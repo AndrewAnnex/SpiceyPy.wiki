@@ -1,36 +1,36 @@
 **Function Name**: name of the `*_c.c` function, in SpiceyPy the function is called without the `*_c.c`. For example `b1900_c` is called in SpiceyPy as: `SpiceyPy.b1900()`.
 
-**Written**: True if the function wrapper is written, false if it is not written
+**Written**: Yes if the function wrapper is written, No if it is not written
 
-**Tested**: True if the function has been tested or is known to work, False otherwise
+**Tested**: Yes if the function has been tested or is known to work, No if otherwise
 
 **Issues**: Issues or notes for functions.
 
 Function Name | Written | Tested | Issues |
 ----|-----|----|----
-APPNDC_C| | |
-APPNDD_C| | |
-APPNDI_C| | |
-AXISAR_C| | |
-B1900_C| | |
-B1950_C| | |
-BADKPV_C| | |
-BODC2N_C| | |
-BODC2S_C| | |
-BODDEF_C| | |
-BODFND_C| | |
-BODN2C_C| | |
-BODS2C_C| | |
-BODVAR_C| | |
-BODVCD_C| | |
-BODVRD_C| | |
-BRCKTD_C| | |
-BRCKTI_C| | |
-BSCHOC_C| | |
-BSCHOI_C| | |
-BSRCHC_C| | |
-BSRCHD_C| | |
-BSRCHI_C| | |
+APPNDC_C| No | No | Cells not working yet.
+APPNDD_C| No | No | Cells not working yet.
+APPNDI_C| No | No | Cells not working yet.
+AXISAR_C| Yes | No |
+B1900_C| Yes | Yes |
+B1950_C| Yes | Yes |
+BADKPV_C| Yes | No |
+BODC2N_C| Yes | No |
+BODC2S_C| Yes | No |
+BODDEF_C| Yes | No |
+BODFND_C| Yes | Yes |
+BODN2C_C| Yes | Yes |
+BODS2C_C| Yes | No |
+BODVAR_C| Yes | No |
+BODVCD_C| Yes | Yes |
+BODVRD_C| Yes | Yes |
+BRCKTD_C| Yes | Yes |
+BRCKTI_C| Yes | Yes |
+BSCHOC_C| Yes | No |
+BSCHOI_C| Yes | No |
+BSRCHC_C| Yes | Yes |
+BSRCHD_C| Yes | Yes |
+BSRCHI_C| Yes | Yes |
 CARD_C| | |
 CGV2EL_C| | |
 CHKIN_C| | |
