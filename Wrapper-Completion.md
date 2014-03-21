@@ -459,58 +459,58 @@ VADDG_C| | |
 VALID_C| | |
 VCRSS_C| | |
 VDIST_C| | |
-VDISTG_C| | |
-VDOT_C| | |
-VDOTG_C| | |
-VEQU_C| | |
-VEQUG_C| | |
-VHAT_C| | |
-VHATG_C| | |
-VLCOM3_C| | |
-VLCOM_C| | |
-VLCOMG_C| | |
-VMINUG_C| | |
-VMINUS_C| | |
-VNORM_C| | |
-VNORMG_C| | |
-VPACK_C| | |
-VPERP_C| | |
-VPRJP_C| | |
-VPRJPI_C| | |
-VPROJ_C| | |
-VREL_C| | |
-VRELG_C| | |
-VROTV_C| | |
-VSCL_C| | |
-VSCLG_C| | |
-VSEP_C| | |
-VSEPG_C| | |
-VSUB_C| | |
-VSUBG_C| | |
-VTMV_C| | |
-VTMVG_C| | |
-VUPACK_C| | |
-VZERO_C| | |
-VZEROG_C| | |
-WNCARD_C| | |
-WNCOMD_C| | |
-WNCOND_C| | |
-WNDIFD_C| | |
-WNELMD_C| | |
-WNEXPD_C| | |
-WNEXTD_C| | |
-WNFETD_C| | |
-WNFILD_C| | |
-WNFLTD_C| | |
-WNINCD_C| | |
-WNINSD_C| | |
-WNINTD_C| | |
-WNRELD_C| | |
-WNSUMD_C| | |
-WNUNID_C| | |
-WNVALD_C| | |
-XF2EUL_C| | |
-XF2RAV_C| | |
-XPOSE6_C| | |
-XPOSE_C| | |
-XPOSEG_C| | |
+VDISTG_C| Yes | No |
+VDOT_C| Yes | No |
+VDOTG_C| Yes | No |
+VEQU_C| Yes | Yes |
+VEQUG_C| Yes | Yes |
+VHAT_C| Yes | Yes |
+VHATG_C| Yes | Yes |
+VLCOM3_C| Yes | No |
+VLCOM_C| Yes | No |
+VLCOMG_C| Yes | No |
+VMINUG_C| Yes | No |
+VMINUS_C| Yes | No |
+VNORM_C| Yes | Yes |
+VNORMG_C| Yes | No |
+VPACK_C| Yes | Yes |
+VPERP_C| Yes | Yes |
+VPRJP_C| Yes | Yes |
+VPRJPI_C| Yes | Yes |
+VPROJ_C| Yes | Yes |
+VREL_C| Yes | Yes |
+VRELG_C| Yes | No |
+VROTV_C| Yes | Yes | Just a note: halfpi is not exactly reprentable in IEEE 754 notation,
+VSCL_C| Yes | No |
+VSCLG_C| Yes | No |
+VSEP_C| Yes | No |
+VSEPG_C| Yes | No |
+VSUB_C| Yes | No |
+VSUBG_C| Yes | No |
+VTMV_C| Yes | No |
+VTMVG_C| Yes | No |
+VUPACK_C| Yes | Yes |
+VZERO_C| Yes | Yes |
+VZEROG_C| Yes | Yes |
+WNCARD_C| No | No |
+WNCOMD_C| No | No |
+WNCOND_C| No | No |
+WNDIFD_C| No | No |
+WNELMD_C| No | No |
+WNEXPD_C| No | No |
+WNEXTD_C| No | No |
+WNFETD_C| No | No |
+WNFILD_C| No | No |
+WNFLTD_C| No | No |
+WNINCD_C| No | No |
+WNINSD_C| No | No |
+WNINTD_C| No | No |
+WNRELD_C| No | No |
+WNSUMD_C| No | No |
+WNUNID_C| No | No |
+WNVALD_C| No | No |
+XF2EUL_C| Yes | No |
+XF2RAV_C| Yes | No |
+XPOSE6_C| Yes | No |
+XPOSE_C| Yes | Yes |
+XPOSEG_C| Yes | No |
