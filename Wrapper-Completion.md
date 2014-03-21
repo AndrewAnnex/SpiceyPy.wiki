@@ -31,55 +31,55 @@ BSCHOI_C| Yes | No |
 BSRCHC_C| Yes | Yes |
 BSRCHD_C| Yes | Yes |
 BSRCHI_C| Yes | Yes |
-CARD_C| | |
-CGV2EL_C| | |
-CHKIN_C| | |
-CHKOUT_C| | |
-CIDFRM_C| | |
-CKCLS_C| | |
-CKCOV_C| | |
-CKGP_C| | |
-CKGPAV_C| | |
-CKLPF_C| | |
-CKOBJ_C| | |
-CKOPN_C| | |
-CKUPF_C| | |
-CKW01_C| | |
-CKW02_C| | |
-CKW03_C| | |
-CKW05_C| | |
-CLIGHT_C| | |
-CLPOOL_C| | |
-CMPRSS_C| | |
-CNMFRM_C| | |
-CONICS_C| | |
-CONVRT_C| | |
-COPY_C| | |
-CPOS_C| | |
-CPOSR_C| | |
-CVPOOL_C| | |
-CYLLAT_C| | |
-CYLREC_C| | |
-CYLSPH_C| | |
-DAFAC_C| | |
-DAFBBS_C| | |
-DAFBFS_C| | |
-DAFCLS_C| | |
-DAFCS_C| | |
-DAFDC_C| | |
-DAFEC_C| | |
-DAFFNA_C| | |
-DAFFPA_C| | |
-DAFGDA_C| | |
-DAFGN_C| | |
-DAFGS_C| | |
-DAFGSR_C| | |
-DAFOPR_C| | |
-DAFOPW_C| | |
-DAFPS_C| | |
-DAFRDA_C| | |
-DAFRFR_C| | |
-DAFRS_C| | |
+CARD_C| No | No | Cells, not working yet
+CGV2EL_C| Yes | No |
+CHKIN_C| Yes | No |
+CHKOUT_C| Yes | No |
+CIDFRM_C| Yes | No |
+CKCLS_C| Yes | No |
+CKCOV_C| No | No | Cells, not working yet
+CKGP_C| Yes | No |
+CKGPAV_C| Yes | No |
+CKLPF_C| Yes | No |
+CKOBJ_C| No | No | Cells, not working yet
+CKOPN_C| Yes | No |
+CKUPF_C| Yes | No |
+CKW01_C| Yes | No |
+CKW02_C| Yes | No |
+CKW03_C| Yes | No |
+CKW05_C| No | No | Ck05 type not made yet
+CLIGHT_C| Yes | No |
+CLPOOL_C| Yes | No |
+CMPRSS_C| Yes | No |
+CNMFRM_C| Yes | No |
+CONICS_C| Yes | No |
+CONVRT_C| Yes | Yes |
+COPY_C| No | No | Cells, not working yet
+CPOS_C| Yes | No |
+CPOSR_C| Yes | No |
+CVPOOL_C| Yes | No |
+CYLLAT_C| Yes | No |
+CYLREC_C| Yes | No |
+CYLSPH_C| Yes | No |
+DAFAC_C| No | No |
+DAFBBS_C| Yes | No |
+DAFBFS_C| Yes | No |
+DAFCLS_C| Yes | No |
+DAFCS_C| Yes | No |
+DAFDC_C| Yes | No |
+DAFEC_C| No | No |
+DAFFNA_C| Yes | No |
+DAFFPA_C| Yes | No |
+DAFGDA_C| Yes | No |
+DAFGN_C| Yes | No |
+DAFGS_C| No | No |
+DAFGSR_C| No | No |
+DAFOPR_C| Yes | No |
+DAFOPW_C| Yes | No |
+DAFPS_C| Yes | No |
+DAFRDA_C| No | No | Deprecated function
+DAFRFR_C| Yes | No |
+DAFRS_C| Yes | No |
 DAFUS_C| | |
 DASAC_C| | |
 DASCLS_C| | |
