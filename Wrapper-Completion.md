@@ -191,43 +191,43 @@ GFINTH_C| | |
 GFOCCE_C| | |
 GFOCLT_C| | |
 GFPOSC_C| | |
-GFREFN_C| | |
-GFREPF_C| | |
-GFREPI_C| | |
-GFREPU_C| | |
-GFRFOV_C| | |
-GFRR_C| | |
-GFSEP_C| | |
-GFSNTC_C| | |
-GFSSTP_C| | |
-GFSTEP_C| | |
-GFSUBC_C| | |
-GFTFOV_C| | |
-GFUDS_C| | |
-GIPOOL_C| | |
-GNPOOL_C| | |
-HALFPI_C| | |
-HX2DP_C| | |
-IDENT_C| | |
-ILLUM_C| | |
-ILUMIN_C| | |
-INEDPL_C| | |
-INELPL_C| | |
-INRYPL_C| | |
-INSRTC_C| | |
-INSRTD_C| | |
-INSRTI_C| | |
-INTER_C| | |
-INTMAX_C| | |
-INTMIN_C| | |
-INVERT_C| | |
-INVORT_C| | |
-ISORDV_C| | |
-ISRCHC_C| | |
-ISRCHD_C| | |
-ISRCHI_C| | |
-ISROT_C| | |
-ISWHSP_C| | |
+GFREFN_C| Yes | No |
+GFREPF_C| Yes | No |
+GFREPI_C| No | No | Cells
+GFREPU_C| Yes | No |
+GFRFOV_C| No | No | Cells
+GFRR_C| No | No | Cells
+GFSEP_C| No | No | Cells
+GFSNTC_C| No | No | Cells
+GFSSTP_C| Yes | No |
+GFSTEP_C| Yes | No |
+GFSUBC_C| No | No | Cells
+GFTFOV_C| No | No | Cells
+GFUDS_C| No | No | Cells
+GIPOOL_C| Yes | Yes |
+GNPOOL_C| No | No |
+HALFPI_C| Yes | Yes |
+HX2DP_C| Yes | No |
+IDENT_C| Yes | Yes |
+ILLUM_C| Yes | No |
+ILUMIN_C| Yes | Yes |
+INEDPL_C| Yes | No |
+INELPL_C| Yes | No |
+INRYPL_C| Yes | No |
+INSRTC_C| No | No | No Cells yet
+INSRTD_C| No | No | No Cells yet
+INSRTI_C| No | No | No Cells yet
+INTER_C| No | No | No Cells yet
+INTMAX_C| Yes | Yes |
+INTMIN_C| Yes | Yes |
+INVERT_C| Yes | No |
+INVORT_C| Yes | No |
+ISORDV_C| Yes | No |
+ISRCHC_C| No | No |
+ISRCHD_C| Yes | No |
+ISRCHI_C| Yes | No |
+ISROT_C| Yes | No |
+ISWHSP_C| Yes | No |
 J1900_C| Yes | Yes |
 J1950_C| Yes | Yes |
 J2000_C| Yes | Yes |
