@@ -387,13 +387,13 @@ SPKAPS_C| No | No |
 SPKCLS_C| Yes | No |
 SPKCOV_C| No | No | Cells
 SPKEZ_C| Yes | No |
-SPKEZP_C| No | No |
-SPKEZR_C| No | No |
-SPKGEO_C| No | No |
-SPKGPS_C| No | No |
-SPKLEF_C| No | No |
-SPKLTC_C| No | No |
-SPKOBJ_C| No | No |
+SPKEZP_C| Yes | No |
+SPKEZR_C| Yes | No |
+SPKGEO_C| Yes | No |
+SPKGPS_C| Yes | No |
+SPKLEF_C| Yes | No |
+SPKLTC_C| Yes | No |
+SPKOBJ_C| No | No | Cells, not working yet
 SPKOPA_C| No | No |
 SPKOPN_C| No | No |
 SPKPDS_C| No | No |
