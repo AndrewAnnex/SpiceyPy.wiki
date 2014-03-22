@@ -413,52 +413,52 @@ SPKW13_C| | |
 SPKW15_C| | |
 SPKW17_C| | |
 SPKW18_C| | |
-SRFREC_C| | |
-SRFXPT_C| | |
-SSIZE_C| | |
-STELAB_C| | |
-STPOOL_C| | |
-STR2ET_C| | |
-SUBPNT_C| | |
-SUBPT_C| | |
-SUBSLR_C| | |
-SUBSOL_C| | |
-SUMAD_C| | |
-SUMAI_C| | |
-SURFNM_C| | |
-SURFPT_C| | |
-SURFPV_C| | |
-SWPOOL_C| | |
-SXFORM_C| | |
-SZPOOL_C| | |
-TIMDEF_C| | |
-TIMOUT_C| | |
-TIPBOD_C| | |
-TISBOD_C| | |
-TKVRSN_C| | |
-TPARSE_C| | |
-TPICTR_C| | |
-TRACE_C| | |
-TRCOFF_C| | |
-TSETYR_C| | |
-TWOPI_C| | |
-TWOVEC_C| | |
-TYEAR_C| | |
-UCASE_C| | |
-UCRSS_C| | |
-UDDC_C| | |
-UDDF_C| | |
-UNION_C| | |
-UNITIM_C| | |
-UNLOAD_C| | |
-UNORM_C| | |
-UNORMG_C| | |
-UTC2ET_C| | |
-VADD_C| | |
-VADDG_C| | |
-VALID_C| | |
-VCRSS_C| | |
-VDIST_C| | |
+SRFREC_C| Yes | No |
+SRFXPT_C| Yes | No |
+SSIZE_C| No | No |
+STELAB_C| Yes | No |
+STPOOL_C| Yes | No |
+STR2ET_C| Yes | Yes |
+SUBPNT_C| Yes | No |
+SUBPT_C| Yes | No |
+SUBSLR_C| Yes | No |
+SUBSOL_C| Yes | No |
+SUMAD_C| Yes | Yes |
+SUMAI_C| Yes | Yes |
+SURFNM_C| Yes | No |
+SURFPT_C| Yes | No |
+SURFPV_C| Yes | No |
+SWPOOL_C| Yes | No |
+SXFORM_C| Yes | No |
+SZPOOL_C| Yes | Yes |
+TIMDEF_C| Yes | No |
+TIMOUT_C| Yes | No |
+TIPBOD_C| Yes | No |
+TISBOD_C| Yes | No |
+TKVRSN_C| Yes | Yes |
+TPARSE_C| Yes | No |
+TPICTR_C| Yes | No |
+TRACE_C| Yes | No |
+TRCOFF_C| Yes | No |
+TSETYR_C| Yes | No |
+TWOPI_C| Yes | Yes |
+TWOVEC_C| Yes | No |
+TYEAR_C| Yes | No |
+UCASE_C| Yes | Yes |
+UCRSS_C| Yes | No |
+UDDC_C| No | No | callback
+UDDF_C| No | No | callback
+UNION_C| No | No | cells
+UNITIM_C| Yes | No |
+UNLOAD_C| Yes | No |
+UNORM_C| Yes | Yes |
+UNORMG_C| Yes | Yes |
+UTC2ET_C| Yes | No |
+VADD_C| Yes | Yes |
+VADDG_C| Yes | Yes |
+VALID_C| No | No | Cells
+VCRSS_C| Yes | Yes |
+VDIST_C| Yes | Yes |
 VDISTG_C| Yes | No |
 VDOT_C| Yes | No |
 VDOTG_C| Yes | No |
