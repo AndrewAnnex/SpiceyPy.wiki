@@ -2,7 +2,7 @@
 
 **Written**: Yes if the function wrapper is written, No if it is not written
 
-**Tested**: Yes if the function has been tested or is known to work, No if otherwise
+**Tested**: Yes if the function has been tested or is known to work, No if otherwise. In general however non-tested functions probably work and won't cause a crash unless the user does something completely unwise. Please let us know if a function listed as tested works for you or not!
 
 **Issues**: Issues or notes for functions.
 
