@@ -80,117 +80,117 @@ DAFPS_C| Yes | No |
 DAFRDA_C| No | No | Deprecated function
 DAFRFR_C| Yes | No |
 DAFRS_C| Yes | No |
-DAFUS_C| | |
-DASAC_C| | |
-DASCLS_C| | |
-DASEC_C| | |
-DASOPR_C| | |
-DCYLDR_C| | |
-DELTET_C| | |
-DET_C| | |
-DGEODR_C| | |
-DIAGS2_C| | |
-DIFF_C| | |
-DLATDR_C| | |
-DP2HX_C| | |
-DPGRDR_C| | |
-DPMAX_C| | |
-DPMIN_C| | |
-DPR_C| | |
-DRDCYL_C| | |
-DRDGEO_C| | |
-DRDLAT_C| | |
-DRDPGR_C| | |
-DRDSPH_C| | |
-DSPHDR_C| | |
-DTPOOL_C| | |
-DUCRSS_C| | |
-DVCRSS_C| | |
-DVDOT_C| | |
-DVHAT_C| | |
-DVNORM_C| | |
-DVPOOL_C| | |
-DVSEP_C| | |
-EDLIMB_C| | |
-EKACEC_C| | |
-EKACED_C| | |
-EKACEI_C| | |
-EKACLC_C| | |
-EKACLD_C| | |
-EKACLI_C| | |
-EKAPPR_C| | |
-EKBSEG_C| | |
-EKCCNT_C| | |
-EKCII_C| | |
-EKCLS_C| | |
-EKDELR_C| | |
-EKFFLD_C| | |
-EKFIND_C| | |
-EKGC_C| | |
-EKGD_C| | |
-EKGI_C| | |
-EKIFLD_C| | |
-EKINSR_C| | |
-EKLEF_C| | |
-EKNELT_C| | |
-EKNSEG_C| | |
-EKNTAB_C| | |
-EKOPN_C| | |
-EKOPR_C| | |
-EKOPS_C| | |
-EKOPW_C| | |
-EKPSEL_C| | |
-EKRCEC_C| | |
-EKRCED_C| | |
-EKRCEI_C| | |
-EKSSUM_C| | |
-EKTNAM_C| | |
-EKUCEC_C| | |
-EKUCED_C| | |
-EKUCEI_C| | |
-EKUEF_C| | |
-EL2CGV_C| | |
-ELEMC_C| | |
-ELEMD_C| | |
-ELEMI_C| | |
-EQSTR_C| | |
-ERRACT_C| | |
-ERRCH_C| | |
-ERRDEV_C| | |
-ERRDP_C| | |
-ERRINT_C| | |
-ERRPRT_C| | |
-ESRCHC_C| | |
-ET2LST_C| | |
-ET2UTC_C| | |
-ETCAL_C| | |
-EUL2M_C| | |
-EUL2XF_C| | |
-EXISTS_C| | |
-EXPOOL_C| | |
-FAILED_C| | |
-FRAME_C| | |
-FRINFO_C| | |
-FRMNAM_C| | |
-FTNCLS_C| | |
-FURNSH_C| | |
-GCPOOL_C| | |
-GDPOOL_C| | |
-GEOREC_C| | |
-GETCML_C| | |
-GETELM_C| | |
-GETFAT_C| | |
-GETFOV_C| | |
-GETMSG_C| | |
-GFBAIL_C| | |
-GFCLRH_C| | |
-GFDIST_C| | |
-GFEVNT_C| | |
-GFFOVE_C| | |
-GFINTH_C| | |
-GFOCCE_C| | |
-GFOCLT_C| | |
-GFPOSC_C| | |
+DAFUS_C| No | No |
+DASAC_C| No | No |
+DASCLS_C| Yes | No |
+DASEC_C| No | No |
+DASOPR_C| Yes | No |
+DCYLDR_C| Yes | No |
+DELTET_C| Yes | No |
+DET_C| Yes | No |
+DGEODR_C| Yes | No |
+DIAGS2_C| Yes | No |
+DIFF_C| No | No | Cells
+DLATDR_C| Yes | No |
+DP2HX_C| Yes | Yes (ish) | you must add 1 to lenout for it to work properly, so string length may need to be handled with some process that adds one to the length or removes the user from making the decision entirely may be what causes certain strings to fail
+DPGRDR_C| Yes | No |
+DPMAX_C| Yes | No |
+DPMIN_C| Yes | No |
+DPR_C| Yes | Yes |
+DRDCYL_C| Yes | No |
+DRDGEO_C| Yes | No |
+DRDLAT_C| Yes | No |
+DRDPGR_C| Yes | No |
+DRDSPH_C| Yes | No |
+DSPHDR_C| Yes | No |
+DTPOOL_C| Yes | No |
+DUCRSS_C| Yes | No |
+DVCRSS_C| Yes | No |
+DVDOT_C| Yes | No |
+DVHAT_C| Yes | No |
+DVNORM_C| Yes | No |
+DVPOOL_C| Yes | No |
+DVSEP_C| Yes | No |
+EDLIMB_C| Yes | No |
+EKACEC_C| Yes | No |
+EKACED_C| Yes | No |
+EKACEI_C| Yes | No |
+EKACLC_C| Yes | No |
+EKACLD_C| Yes | No |
+EKACLI_C| Yes | No |
+EKAPPR_C| Yes | No |
+EKBSEG_C| Yes | No |
+EKCCNT_C| Yes | No |
+EKCII_C| No | No |
+EKCLS_C| Yes | No |
+EKDELR_C| Yes | No |
+EKFFLD_C| Yes | No |
+EKFIND_C| Yes | No |
+EKGC_C| Yes | No |
+EKGD_C| Yes | No |
+EKGI_C| Yes | No |
+EKIFLD_C| No | No |
+EKINSR_C| Yes | No |
+EKLEF_C| Yes | No |
+EKNELT_C| Yes | No |
+EKNSEG_C| Yes | No |
+EKNTAB_C| Yes | No |
+EKOPN_C| Yes | No |
+EKOPR_C| Yes | No |
+EKOPS_C| Yes | No |
+EKOPW_C| Yes | No |
+EKPSEL_C| No | No |
+EKRCEC_C| No | No |
+EKRCED_C| No | No |
+EKRCEI_C| No | No |
+EKSSUM_C| No | No |
+EKTNAM_C| No | No |
+EKUCEC_C| No | No |
+EKUCED_C| No | No |
+EKUCEI_C| No | No |
+EKUEF_C| Yes | No |
+EL2CGV_C| Yes | No |
+ELEMC_C| No | No |
+ELEMD_C| No | No |
+ELEMI_C| No | No |
+EQSTR_C| Yes | No |
+ERRACT_C| Yes | Yes | new method for dealing with returned strings/buffers, but action must be a binary string!
+ERRCH_C| Yes | Yes |
+ERRDEV_C| No | No |
+ERRDP_C| Yes | No |
+ERRINT_C| Yes | No |
+ERRPRT_C| No | No |
+ESRCHC_C| No | No |
+ET2LST_C| Yes | No |
+ET2UTC_C| Yes | No |
+ETCAL_C| Yes | No |
+EUL2M_C| Yes | No |
+EUL2XF_C| Yes | No |
+EXISTS_C| Yes | No |
+EXPOOL_C| Yes | No |
+FAILED_C| Yes | No |
+FRAME_C| Yes | Yes |
+FRINFO_C| Yes | No |
+FRMNAM_C| Yes | No |
+FTNCLS_C| Yes | No |
+FURNSH_C| Yes | Yes |
+GCPOOL_C| Yes | No |
+GDPOOL_C| Yes | No |
+GEOREC_C| Yes | No |
+GETCML_C| No | No | Not really needed in python?
+GETELM_C| No | No | Cells not working yet
+GETFAT_C| Yes | No |
+GETFOV_C| Yes | Yes |
+GETMSG_C| Yes | No |
+GFBAIL_C| Yes | No |
+GFCLRH_C| Yes | No |
+GFDIST_C| No | No | Cells not working yet
+GFEVNT_C| No | No | Cells not working yet, also callbacks?
+GFFOVE_C| No | No | Cells not working yet, also callbacks?
+GFINTH_C| Yes | No |
+GFOCCE_C| No | No | Cells not working yet, also callbacks?
+GFOCLT_C| No | No | Cells not working yet
+GFPOSC_C| No | No | Cells not working yet
 GFREFN_C| Yes | No |
 GFREPF_C| Yes | No |
 GFREPI_C| No | No | Cells
