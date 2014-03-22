@@ -384,9 +384,9 @@ SPKACS_C| No | No |
 SPKAPO_C| No | No |
 SPKAPP_C| No | No |
 SPKAPS_C| No | No |
-SPKCLS_C| No | No |
-SPKCOV_C| No | No |
-SPKEZ_C| No | No |
+SPKCLS_C| Yes | No |
+SPKCOV_C| No | No | Cells
+SPKEZ_C| Yes | No |
 SPKEZP_C| No | No |
 SPKEZR_C| No | No |
 SPKGEO_C| No | No |
