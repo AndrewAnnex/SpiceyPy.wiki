@@ -228,191 +228,191 @@ ISRCHD_C| | |
 ISRCHI_C| | |
 ISROT_C| | |
 ISWHSP_C| | |
-J1900_C| | |
-J1950_C| | |
-J2000_C| | |
-J2100_C| | |
-JYEAR_C| | |
-KCLEAR_C| | |
-KDATA_C| | |
-KINFO_C| | |
-KTOTAL_C| | |
-KXTRCT_C| | |
-LASTNB_C| | |
-LATCYL_C| | |
-LATREC_C| | |
-LATSPH_C| | |
-LCASE_C| | |
-LDPOOL_C| | |
-LMPOOL_C| | |
-LPARSE_C| | |
-LPARSM_C| | |
-LPARSS_C| | |
-LSPCN_C| | |
-LSTLEC_C| | |
-LSTLED_C| | |
-LSTLEI_C| | |
-LSTLTC_C| | |
-LSTLTD_C| | |
-LSTLTI_C| | |
-LTIME_C| | |
-LX4DEC_C| | |
-LX4NUM_C| | |
-LX4SGN_C| | |
-LX4UNS_C| | |
-LXQSTR_C| | |
-M2EUL_C| | |
-M2Q_C| | |
-MATCHI_C| | |
-MATCHW_C| | |
-MAXD_C| | |
-MAXI_C| | |
-MEQU_C| | |
-MEQUG_C| | |
-MIND_C| | |
-MINI_C| | |
-MTXM_C| | |
-MTXMG_C| | |
-MTXV_C| | |
-MTXVG_C| | |
-MXM_C| | |
-MXMG_C| | |
-MXMT_C| | |
-MXMTG_C| | |
-MXV_C| | |
-MXVG_C| | |
-NAMFRM_C| | |
-NCPOS_C| | |
-NCPOSR_C| | |
-NEARPT_C| | |
-NPEDLN_C| | |
-NPELPT_C| | |
-NPLNPT_C| | |
-NVC2PL_C| | |
-NVP2PL_C| | |
-ORDC_C| | |
-ORDD_C| | |
-ORDERC_C| | |
-ORDERD_C| | |
-ORDERI_C| | |
-ORDI_C| | |
-OSCELT_C| | |
-PCKCOV_C| | |
-PCKFRM_C| | |
-PCKLOF_C| | |
-PCKUOF_C| | |
-PCPOOL_C| | |
-PDPOOL_C| | |
-PGRREC_C| | |
-PI_C| | |
-PIPOOL_C| | |
-PJELPL_C| | |
-PL2NVC_C| | |
-PL2NVP_C| | |
-PL2PSV_C| | |
-POS_C| | |
-POSR_C| | |
-PROMPT_C| | |
-PROP2B_C| | |
-PRSDP_C| | |
-PRSINT_C| | |
-PSV2PL_C| | |
-PUTCML_C| | |
-PXFORM_C| | |
-Q2M_C| | |
-QDQ2AV_C| | |
-QXQ_C| | |
-RADREC_C| | |
-RAV2XF_C| | |
-RAXISA_C| | |
-RDTEXT_C| | |
-RECCYL_C| | |
-RECGEO_C| | |
-RECLAT_C| | |
-RECPGR_C| | |
-RECRAD_C| | |
-RECSPH_C| | |
-REMOVC_C| | |
-REMOVD_C| | |
-REMOVI_C| | |
-REORDC_C| | |
-REORDD_C| | |
-REORDI_C| | |
-REORDL_C| | |
-REPMC_C| | |
-REPMCT_C| | |
-REPMD_C| | |
-REPMF_C| | |
-REPMI_C| | |
-REPMOT_C| | |
-RESET_C| | |
-RETURN_C| | |
-ROTATE_C| | |
-ROTMAT_C| | |
-ROTVEC_C| | |
-RPD_C| | |
-RQUAD_C| | |
-SAELGV_C| | |
-SCARD_C| | |
-SCDECD_C| | |
-SCE2C_C| | |
-SCE2S_C| | |
-SCE2T_C| | |
-SCENCD_C| | |
-SCFMT_C| | |
-SCPART_C| | |
-SCS2E_C| | |
-SCT2E_C| | |
-SCTIKS_C| | |
-SDIFF_C| | |
-SET_C| | |
-SETMSG_C| | |
-SHELLC_C| | |
-SHELLD_C| | |
-SHELLI_C| | |
-SIGERR_C| | |
-SINCPT_C| | |
-SIZE_C| | |
-SPD_C| | |
-SPHCYL_C| | |
-SPHLAT_C| | |
-SPHREC_C| | |
-SPK14A_C| | |
-SPK14B_C| | |
-SPK14E_C| | |
-SPKACS_C| | |
-SPKAPO_C| | |
-SPKAPP_C| | |
-SPKAPS_C| | |
-SPKCLS_C| | |
-SPKCOV_C| | |
-SPKEZ_C| | |
-SPKEZP_C| | |
-SPKEZR_C| | |
-SPKGEO_C| | |
-SPKGPS_C| | |
-SPKLEF_C| | |
-SPKLTC_C| | |
-SPKOBJ_C| | |
-SPKOPA_C| | |
-SPKOPN_C| | |
-SPKPDS_C| | |
-SPKPOS_C| | |
-SPKSSB_C| | |
-SPKSUB_C| | |
-SPKUDS_C| | |
-SPKUEF_C| | |
-SPKW02_C| | |
-SPKW03_C| | |
-SPKW05_C| | |
-SPKW08_C| | |
-SPKW09_C| | |
-SPKW10_C| | |
-SPKW12_C| | |
-SPKW13_C| | |
-SPKW15_C| | |
-SPKW17_C| | |
-SPKW18_C| | |
+J1900_C| Yes | Yes |
+J1950_C| Yes | Yes |
+J2000_C| Yes | Yes |
+J2100_C| Yes | Yes |
+JYEAR_C| Yes | Yes |
+KCLEAR_C| Yes | Yes |
+KDATA_C| Yes | No |
+KINFO_C| Yes | No |
+KTOTAL_C| Yes | Yes |
+KXTRCT_C| No | No | Not needed
+LASTNB_C| Yes | No |
+LATCYL_C| Yes | No |
+LATREC_C| Yes | No |
+LATSPH_C| Yes | No |
+LCASE_C| Yes | No |
+LDPOOL_C| Yes | Yes |
+LMPOOL_C| No | No | 2d char arrays, possible can write this now...
+LPARSE_C| No | No |
+LPARSM_C| No | No |
+LPARSS_C| No | No |
+LSPCN_C| Yes | No |
+LSTLEC_C| No | No | Function not completely written
+LSTLED_C| No | No |
+LSTLEI_C| No | No |
+LSTLTC_C| No | No |
+LSTLTD_C| No | No |
+LSTLTI_C| No | No |
+LTIME_C| Yes | No |
+LX4DEC_C| Yes | No |
+LX4NUM_C| Yes | No |
+LX4SGN_C| Yes | No |
+LX4UNS_C| Yes | No |
+LXQSTR_C| Yes | No |
+M2EUL_C| Yes | No |
+M2Q_C| Yes | No |
+MATCHI_C| Yes | No |
+MATCHW_C| Yes | No |
+MAXD_C| No | No | Not needed, odd function
+MAXI_C| No | No | Not needed, odd function
+MEQU_C| Yes | Yes |
+MEQUG_C| Yes | Yes |
+MIND_C| No | No | Not needed, odd function
+MINI_C| No | No | Not needed, odd function
+MTXM_C| Yes | Yes |
+MTXMG_C| Yes | No |
+MTXV_C| Yes | No |
+MTXVG_C| Yes | Yes |
+MXM_C| Yes | Yes |
+MXMG_C| Yes | Yes |
+MXMT_C| Yes | Yes |
+MXMTG_C| Yes | Yes |
+MXV_C| Yes | No |
+MXVG_C| Yes | Yes |
+NAMFRM_C| Yes | No |
+NCPOS_C| Yes | No |
+NCPOSR_C| Yes | No |
+NEARPT_C| Yes | No |
+NPEDLN_C| Yes | Yes |
+NPELPT_C| Yes | No |
+NPLNPT_C| Yes | Yes |
+NVC2PL_C| Yes | Yes |
+NVP2PL_C| Yes | No |
+ORDC_C| No | No |
+ORDD_C| No | No |
+ORDI_C| No | No |
+ORDERC_C| Yes | No |
+ORDERD_C| Yes | No |
+ORDERI_C| Yes | Yes |
+OSCELT_C| Yes | No |
+PCKCOV_C| No | No | Cells, not working yet
+PCKFRM_C| No | No | Cells, not working yet
+PCKLOF_C| Yes | No |
+PCKUOF_C| Yes | No |
+PCPOOL_C| Yes | No |
+PDPOOL_C| Yes | No |
+PGRREC_C| Yes | No |
+PI_C| Yes | Yes |
+PIPOOL_C| Yes | No |
+PJELPL_C| Yes | No |
+PL2NVC_C| Yes | Yes |
+PL2NVP_C| Yes | No |
+PL2PSV_C| Yes | No |
+POS_C| Yes | Yes |
+POSR_C| Yes | Yes |
+PROMPT_C| No | No | Not needed
+PROP2B_C| Yes | No |
+PRSDP_C| Yes | No |
+PRSINT_C| Yes | No |
+PSV2PL_C| Yes | No |
+PUTCML_C| No | No |
+PXFORM_C| Yes | No |
+Q2M_C| Yes | Yes |
+QDQ2AV_C| Yes | No |
+QXQ_C| Yes | No |
+RADREC_C| Yes | No |
+RAV2XF_C| Yes | No |
+RAXISA_C| Yes | No |
+RDTEXT_C| Yes | No |
+RECCYL_C| Yes | Yes |
+RECGEO_C| Yes | Yes |
+RECLAT_C| Yes | No |
+RECPGR_C| Yes | No |
+RECRAD_C| Yes | No |
+RECSPH_C| Yes | No |
+REMOVC_C| No | No |
+REMOVD_C| No | No |
+REMOVI_C| No | No |
+REORDC_C| No | No |
+REORDD_C| No | No |
+REORDI_C| No | No |
+REORDL_C| No | No |
+REPMC_C| No | No |
+REPMCT_C| No | No |
+REPMD_C| No | No |
+REPMF_C| No | No |
+REPMI_C| No | No |
+REPMOT_C| No | No |
+RESET_C| Yes | No |
+RETURN_C| No | No | Not that important I think
+ROTATE_C| Yes | No |
+ROTMAT_C| Yes | No |
+ROTVEC_C| Yes | No |
+RPD_C| Yes | Yes |
+RQUAD_C| Yes | Yes |
+SAELGV_C| Yes | No |
+SCARD_C| No | No |
+SCDECD_C| Yes | No |
+SCE2C_C| Yes | No |
+SCE2S_C| Yes | No |
+SCE2T_C| Yes | No |
+SCENCD_C| Yes | No |
+SCFMT_C| Yes | No |
+SCPART_C| Yes | No |
+SCS2E_C| Yes | No |
+SCT2E_C| Yes | No |
+SCTIKS_C| Yes | No |
+SDIFF_C| No | No | Cells, not working yet
+SET_C| No | No | Cells, not working yet
+SETMSG_C| Yes | No |
+SHELLC_C| Yes | No | Not Working, mutable char arrays are currently a problem
+SHELLD_C| Yes | No |
+SHELLI_C| Yes | No |
+SIGERR_C| Yes | No |
+SINCPT_C| Yes | Yes |
+SIZE_C| No | No |
+SPD_C| Yes | Yes |
+SPHCYL_C| Yes | Yes |
+SPHLAT_C| Yes | Yes |
+SPHREC_C| Yes | Yes |
+SPK14A_C| No | No |
+SPK14B_C| No | No |
+SPK14E_C| No | No |
+SPKACS_C| No | No |
+SPKAPO_C| No | No |
+SPKAPP_C| No | No |
+SPKAPS_C| No | No |
+SPKCLS_C| No | No |
+SPKCOV_C| No | No |
+SPKEZ_C| No | No |
+SPKEZP_C| No | No |
+SPKEZR_C| No | No |
+SPKGEO_C| No | No |
+SPKGPS_C| No | No |
+SPKLEF_C| No | No |
+SPKLTC_C| No | No |
+SPKOBJ_C| No | No |
+SPKOPA_C| No | No |
+SPKOPN_C| No | No |
+SPKPDS_C| No | No |
+SPKPOS_C| No | No |
+SPKSSB_C| No | No |
+SPKSUB_C| No | No |
+SPKUDS_C| No | No |
+SPKUEF_C| No | No |
+SPKW02_C| No | No |
+SPKW03_C| No | No |
+SPKW05_C| No | No |
+SPKW08_C| No | No |
+SPKW09_C| No | No |
+SPKW10_C| No | No |
+SPKW12_C| No | No |
+SPKW13_C| No | No |
+SPKW15_C| No | No |
+SPKW17_C| No | No |
+SPKW18_C| No | No |
 SRFREC_C| Yes | No |
 SRFXPT_C| Yes | No |
 SSIZE_C| No | No |
