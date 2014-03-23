@@ -72,8 +72,8 @@ Function Name | Written | Tested | Issues |
 [DAFFPA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/daffpa_c.html)| Yes | No |
 [DAFGDA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgda_c.html)| Yes | No |
 [DAFGN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgn_c.html)| Yes | No |
-[DAFGS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgs_c.html)| No | No |
-[DAFGSR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgsr_c.html)| No | No |
+[DAFGS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgs_c.html)| Yes | No | is this a valid way of getting a double array back?
+[DAFGSR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgsr_c.html)| Yes | No |
 [DAFOPR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafopr_c.html)| Yes | No |
 [DAFOPW](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafopw_c.html)| Yes | No |
 [DAFPS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafps_c.html)| Yes | No |
