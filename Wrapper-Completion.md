@@ -394,8 +394,8 @@ Function Name | Written | Tested | Issues |
 [SPKLEF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spklef_c.html)| Yes | No |
 [SPKLTC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkltc_c.html)| Yes | No |
 [SPKOBJ](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkobj_c.html)| No | No | Cells, not working yet
-[SPKOPA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkopa_c.html)| No | No |
-[SPKOPN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkopn_c.html)| No | No |
+[SPKOPA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkopa_c.html)| Yes | No |
+[SPKOPN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkopn_c.html)| Yes | No |
 [SPKPDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpds_c.html)| Yes | No |
 [SPKPOS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpos_c.html)| No | No |
 [SPKSSB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkssb_c.html)| Yes | No |
