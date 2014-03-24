@@ -223,7 +223,7 @@ Function Name | Written | Tested | Issues |
 [INVERT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/invert_c.html)| Yes | No |
 [INVORT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/invort_c.html)| Yes | No |
 [ISORDV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/isordv_c.html)| Yes | No |
-[ISRCHC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/isrchc_c.html)| No | No |
+[ISRCHC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/isrchc_c.html)| Yes | No |
 [ISRCHD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/isrchd_c.html)| Yes | No |
 [ISRCHI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/isrchi_c.html)| Yes | No |
 [ISROT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/isrot_c.html)| Yes | No |
