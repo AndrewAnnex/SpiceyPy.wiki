@@ -121,7 +121,7 @@ Function Name | Written | Tested | Issues |
 [EKAPPR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekappr_c.html)| Yes | No |
 [EKBSEG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekbseg_c.html)| Yes | No |
 [EKCCNT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekccnt_c.html)| Yes | No |
-[EKCII](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekcii_c.html)| No | No |
+[EKCII](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekcii_c.html)| Yes | No | SpiceEKAttDsc data type
 [EKCLS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekcls_c.html)| Yes | No |
 [EKDELR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekdelr_c.html)| Yes | No |
 [EKFFLD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekffld_c.html)| Yes | No |
