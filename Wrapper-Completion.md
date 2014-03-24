@@ -129,7 +129,7 @@ Function Name | Written | Tested | Issues |
 [EKGC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekgc_c.html)| Yes | No |
 [EKGD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekgd_c.html)| Yes | No |
 [EKGI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekgi_c.html)| Yes | No |
-[EKIFLD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekifld_c.html)| No | No |
+[EKIFLD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekifld_c.html)| Yes | No |
 [EKINSR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekinsr_c.html)| Yes | No |
 [EKLEF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/eklef_c.html)| Yes | No |
 [EKNELT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/eknelt_c.html)| Yes | No |
@@ -144,7 +144,7 @@ Function Name | Written | Tested | Issues |
 [EKRCED](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekrced_c.html)| No | No |
 [EKRCEI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekrcei_c.html)| No | No |
 [EKSSUM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekssum_c.html)| No | No |
-[EKTNAM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ektnam_c.html)| No | No |
+[EKTNAM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ektnam_c.html)| Yes | No |
 [EKUCEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekucec_c.html)| No | No |
 [EKUCED](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekuced_c.html)| No | No |
 [EKUCEI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekucei_c.html)| No | No |
