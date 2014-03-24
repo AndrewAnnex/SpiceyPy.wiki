@@ -252,7 +252,7 @@ Function Name | Written | Tested | Issues |
 [LSTLEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstlec_c.html)| No | No | Function not completely written
 [LSTLED](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstled_c.html)| No | No |
 [LSTLEI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstlei_c.html)| No | No |
-[LSTLTC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstltc_c.html)| No | No |
+[LSTLTC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstltc_c.html)| Yes | No |
 [LSTLTD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstltd_c.html)| Yes | No |
 [LSTLTI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstlti_c.html)| Yes | No |
 [LTIME](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ltime_c.html)| Yes | No |
