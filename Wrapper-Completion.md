@@ -397,7 +397,7 @@ Function Name | Written | Tested | Issues |
 [SPKOPA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkopa_c.html)| Yes | No |
 [SPKOPN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkopn_c.html)| Yes | No |
 [SPKPDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpds_c.html)| Yes | No |
-[SPKPOS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpos_c.html)| No | No |
+[SPKPOS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpos_c.html)| Yes | No | Roughly vectorized function... Need better way
 [SPKSSB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkssb_c.html)| Yes | No |
 [SPKSUB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spksub_c.html)| Yes | No |
 [SPKUDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkuds_c.html)| Yes | No |
