@@ -400,7 +400,7 @@ Function Name | Written | Tested | Issues |
 [SPKPOS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpos_c.html)| No | No |
 [SPKSSB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkssb_c.html)| No | No |
 [SPKSUB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spksub_c.html)| No | No |
-[SPKUDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkuds_c.html)| No | No |
+[SPKUDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkuds_c.html)| Yes | No |
 [SPKUEF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkuef_c.html)| Yes | No |
 [SPKW02](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw02_c.html)| No | No |
 [SPKW03](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw03_c.html)| No | No |
