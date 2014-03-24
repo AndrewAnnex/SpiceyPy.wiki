@@ -253,8 +253,8 @@ Function Name | Written | Tested | Issues |
 [LSTLED](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstled_c.html)| No | No |
 [LSTLEI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstlei_c.html)| No | No |
 [LSTLTC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstltc_c.html)| No | No |
-[LSTLTD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstltd_c.html)| No | No |
-[LSTLTI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstlti_c.html)| No | No |
+[LSTLTD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstltd_c.html)| Yes | No |
+[LSTLTI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstlti_c.html)| Yes | No |
 [LTIME](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ltime_c.html)| Yes | No |
 [LX4DEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lx4dec_c.html)| Yes | No |
 [LX4NUM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lx4num_c.html)| Yes | No |
