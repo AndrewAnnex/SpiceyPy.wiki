@@ -249,9 +249,9 @@ Function Name | Written | Tested | Issues |
 [LPARSM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lparsm_c.html)| No | No |
 [LPARSS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lparss_c.html)| No | No |
 [LSPCN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lspcn_c.html)| Yes | No |
-[LSTLEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstlec_c.html)| No | No | Function not completely written
-[LSTLED](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstled_c.html)| No | No |
-[LSTLEI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstlei_c.html)| No | No |
+[LSTLEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstlec_c.html)| Yes | No | 
+[LSTLED](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstled_c.html)| Yes | No |
+[LSTLEI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstlei_c.html)| Yes | No |
 [LSTLTC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstltc_c.html)| Yes | No |
 [LSTLTD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstltd_c.html)| Yes | No |
 [LSTLTI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstlti_c.html)| Yes | No |
