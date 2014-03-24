@@ -150,9 +150,9 @@ Function Name | Written | Tested | Issues |
 [EKUCEI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekucei_c.html)| No | No |
 [EKUEF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekuef_c.html)| Yes | No |
 [EL2CGV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/el2cgv_c.html)| Yes | No |
-[ELEMC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/elemc_c.html)| No | No |
-[ELEMD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/elemd_c.html)| No | No |
-[ELEMI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/elemi_c.html)| No | No |
+[ELEMC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/elemc_c.html)| No | No | Cells
+[ELEMD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/elemd_c.html)| No | No | Cells 
+[ELEMI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/elemi_c.html)| No | No | Cells
 [EQSTR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/eqstr_c.html)| Yes | No |
 [ERRACT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/erract_c.html)| Yes | Yes | new method for dealing with returned strings/buffers, but action must be a binary string!
 [ERRCH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/errch_c.html)| Yes | Yes |
