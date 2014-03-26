@@ -377,13 +377,13 @@ Function Name | Written | Tested | Issues |
 [SPHCYL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sphcyl_c.html)| Yes | Yes |
 [SPHLAT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sphlat_c.html)| Yes | Yes |
 [SPHREC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sphrec_c.html)| Yes | Yes |
-[SPK14A](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spk14a_c.html)| No | No |
-[SPK14B](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spk14b_c.html)| No | No |
-[SPK14E](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spk14e_c.html)| No | No |
-[SPKACS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkacs_c.html)| No | No |
-[SPKAPO](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkapo_c.html)| No | No |
-[SPKAPP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkapp_c.html)| No | No |
-[SPKAPS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkaps_c.html)| No | No |
+[SPK14A](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spk14a_c.html)| No | No | array [] as argument, not sure if I have delt with this yet...
+[SPK14B](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spk14b_c.html)| Yes | No |
+[SPK14E](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spk14e_c.html)| Yes | No |
+[SPKACS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkacs_c.html)| Yes | No |
+[SPKAPO](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkapo_c.html)| Yes | No |
+[SPKAPP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkapp_c.html)| Yes | No |
+[SPKAPS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkaps_c.html)| Yes | No |
 [SPKCLS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcls_c.html)| Yes | No |
 [SPKCOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcov_c.html)| No | No | Cells
 [SPKEZ](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkez_c.html)| Yes | No |
