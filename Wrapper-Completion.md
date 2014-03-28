@@ -90,7 +90,7 @@ Function Name | Written | Tested | Issues |
 [DET](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/det_c.html)| Yes | No |
 [DGEODR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dgeodr_c.html)| Yes | No |
 [DIAGS2](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/diags2_c.html)| Yes | No |
-[DIFF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/diff_c.html)| No | No | Cells
+[DIFF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/diff_c.html)| Yes | No |
 [DLATDR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlatdr_c.html)| Yes | No |
 [DP2HX](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dp2hx_c.html)| Yes | Yes (ish) | you must add 1 to lenout for it to work properly, so string length may need to be handled with some process that adds one to the length or removes the user from making the decision entirely may be what causes certain strings to fail
 [DPGRDR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dpgrdr_c.html)| Yes | No |
