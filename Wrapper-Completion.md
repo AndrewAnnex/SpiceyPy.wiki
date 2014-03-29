@@ -493,9 +493,9 @@ Function Name | Written | Tested | Issues |
 [VZERO](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/vzero_c.html)| Yes | Yes |
 [VZEROG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/vzerog_c.html)| Yes | Yes |
 [WNCARD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wncard_c.html)| Yes | No |
-[WNCOMD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wncomd_c.html)| No | No |
-[WNCOND](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wncond_c.html)| No | No |
-[WNDIFD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wndifd_c.html)| No | No |
+[WNCOMD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wncomd_c.html)| Yes | No |
+[WNCOND](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wncond_c.html)| Yes | No |
+[WNDIFD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wndifd_c.html)| Yes | No |
 [WNELMD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wnelmd_c.html)| No | No |
 [WNEXPD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wnexpd_c.html)| No | No |
 [WNEXTD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wnextd_c.html)| No | No |
