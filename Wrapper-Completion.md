@@ -365,7 +365,7 @@ Function Name | Written | Tested | Issues |
 [SCT2E](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sct2e_c.html)| Yes | No |
 [SCTIKS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sctiks_c.html)| Yes | No |
 [SDIFF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sdiff_c.html)| Yes | No |
-[SET](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/set_c.html)| No | No |
+[SET](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/set_c.html)| Yes | No |
 [SETMSG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/setmsg_c.html)| Yes | No |
 [SHELLC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/shellc_c.html)| Yes | No | Not Working, mutable char arrays are currently a problem
 [SHELLD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/shelld_c.html)| Yes | No |
@@ -385,7 +385,7 @@ Function Name | Written | Tested | Issues |
 [SPKAPP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkapp_c.html)| Yes | No |
 [SPKAPS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkaps_c.html)| Yes | No |
 [SPKCLS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcls_c.html)| Yes | No |
-[SPKCOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcov_c.html)| No | No |
+[SPKCOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcov_c.html)| Yes | No |
 [SPKEZ](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkez_c.html)| Yes | No |
 [SPKEZP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkezp_c.html)| Yes | No |
 [SPKEZR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkezr_c.html)| Yes | No |
@@ -393,7 +393,7 @@ Function Name | Written | Tested | Issues |
 [SPKGPS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkgps_c.html)| Yes | No |
 [SPKLEF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spklef_c.html)| Yes | No |
 [SPKLTC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkltc_c.html)| Yes | No |
-[SPKOBJ](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkobj_c.html)| No | No |
+[SPKOBJ](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkobj_c.html)| Yes | No |
 [SPKOPA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkopa_c.html)| Yes | No |
 [SPKOPN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkopn_c.html)| Yes | No |
 [SPKPDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpds_c.html)| Yes | No |
