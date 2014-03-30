@@ -506,9 +506,9 @@ Function Name | Written | Tested | Issues |
 [WNINSD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wninsd_c.html)| Yes | No |
 [WNINTD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wnintd_c.html)| No | No |
 [WNRELD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wnreld_c.html)| No | No |
-[WNSUMD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wnsumd_c.html)| No | No |
-[WNUNID](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wnunid_c.html)| No | No |
-[WNVALD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wnvald_c.html)| No | No |
+[WNSUMD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wnsumd_c.html)| Yes | No |
+[WNUNID](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wnunid_c.html)| Yes | No |
+[WNVALD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wnvald_c.html)| Yes | No |
 [XF2EUL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/xf2eul_c.html)| Yes | No |
 [XF2RAV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/xf2rav_c.html)| Yes | No |
 [XPOSE6](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/xpose6_c.html)| Yes | No |
