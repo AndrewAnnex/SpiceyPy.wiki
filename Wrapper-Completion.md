@@ -456,7 +456,7 @@ Function Name | Written | Tested | Issues |
 [UTC2ET](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/utc2et_c.html)| Yes | No |
 [VADD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/vadd_c.html)| Yes | Yes |
 [VADDG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/vaddg_c.html)| Yes | Yes |
-[VALID](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/valid_c.html)| No | No | Cells
+[VALID](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/valid_c.html)| Yes | No |
 [VCRSS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/vcrss_c.html)| Yes | Yes |
 [VDIST](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/vdist_c.html)| Yes | Yes |
 [VDISTG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/vdistg_c.html)| Yes | No |
