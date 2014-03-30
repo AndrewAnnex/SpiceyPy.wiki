@@ -448,7 +448,7 @@ Function Name | Written | Tested | Issues |
 [UCRSS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ucrss_c.html)| Yes | No |
 [UDDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/uddc_c.html)| No | No | callback
 [UDDF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/uddf_c.html)| No | No | callback
-[UNION](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/union_c.html)| No | No | cells
+[UNION](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/union_c.html)| Yes | No | 
 [UNITIM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/unitim_c.html)| Yes | No |
 [UNLOAD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/unload_c.html)| Yes | No |
 [UNORM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/unorm_c.html)| Yes | Yes |
