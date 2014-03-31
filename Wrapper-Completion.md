@@ -154,9 +154,9 @@ Function Name | Written | Tested | Issues |
 [ELEMD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/elemd_c.html)| Yes | No | 
 [ELEMI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/elemi_c.html)| Yes | No |
 [EQSTR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/eqstr_c.html)| Yes | No |
-[ERRACT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/erract_c.html)| Yes | Yes | new method for dealing with returned strings/buffers, but action must be a binary string!
+[ERRACT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/erract_c.html)| Yes | Yes | new method for dealing with returned strings/buffers see this and errdev for what I did
 [ERRCH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/errch_c.html)| Yes | Yes |
-[ERRDEV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/errdev_c.html)| No | No |
+[ERRDEV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/errdev_c.html)| Yes | No |
 [ERRDP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/errdp_c.html)| Yes | No |
 [ERRINT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/errint_c.html)| Yes | No |
 [ERRPRT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/errprt_c.html)| No | No |
