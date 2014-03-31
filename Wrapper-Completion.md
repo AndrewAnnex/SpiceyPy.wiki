@@ -145,9 +145,9 @@ Function Name | Written | Tested | Issues |
 [EKRCEI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekrcei_c.html)| No | No |
 [EKSSUM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekssum_c.html)| No | No |
 [EKTNAM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ektnam_c.html)| Yes | No |
-[EKUCEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekucec_c.html)| No | No |
-[EKUCED](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekuced_c.html)| No | No |
-[EKUCEI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekucei_c.html)| No | No |
+[EKUCEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekucec_c.html)| Yes | No |
+[EKUCED](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekuced_c.html)| Yes | No |
+[EKUCEI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekucei_c.html)| Yes | No |
 [EKUEF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekuef_c.html)| Yes | No |
 [EL2CGV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/el2cgv_c.html)| Yes | No |
 [ELEMC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/elemc_c.html)| Yes | No | 
