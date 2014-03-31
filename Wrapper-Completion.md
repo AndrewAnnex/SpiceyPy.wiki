@@ -290,9 +290,9 @@ Function Name | Written | Tested | Issues |
 [NPLNPT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/nplnpt_c.html)| Yes | Yes |
 [NVC2PL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/nvc2pl_c.html)| Yes | Yes |
 [NVP2PL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/nvp2pl_c.html)| Yes | No |
-[ORDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ordc_c.html)| No | No |
-[ORDD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ordd_c.html)| No | No |
-[ORDI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ordi_c.html)| No | No |
+[ORDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ordc_c.html)| Yes | No |
+[ORDD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ordd_c.html)| Yes | No |
+[ORDI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ordi_c.html)| Yes | No |
 [ORDERC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/orderc_c.html)| Yes | No |
 [ORDERD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/orderd_c.html)| Yes | No |
 [ORDERI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/orderi_c.html)| Yes | Yes |
