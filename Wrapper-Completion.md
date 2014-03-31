@@ -37,11 +37,11 @@ Function Name | Written | Tested | Issues |
 [CHKOUT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/chkout_c.html)| Yes | No |
 [CIDFRM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cidfrm_c.html)| Yes | No |
 [CKCLS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckcls_c.html)| Yes | No |
-[CKCOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckcov_c.html)| No | No | 
+[CKCOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckcov_c.html)| Yes | No | 
 [CKGP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckgp_c.html)| Yes | No |
 [CKGPAV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckgpav_c.html)| Yes | No |
 [CKLPF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cklpf_c.html)| Yes | No |
-[CKOBJ](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckobj_c.html)| No | No |
+[CKOBJ](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckobj_c.html)| Yes | No |
 [CKOPN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckopn_c.html)| Yes | No |
 [CKUPF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckupf_c.html)| Yes | No |
 [CKW01](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckw01_c.html)| Yes | No |
