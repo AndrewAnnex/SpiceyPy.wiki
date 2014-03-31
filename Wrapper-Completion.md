@@ -159,7 +159,7 @@ Function Name | Written | Tested | Issues |
 [ERRDEV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/errdev_c.html)| Yes | No |
 [ERRDP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/errdp_c.html)| Yes | No |
 [ERRINT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/errint_c.html)| Yes | No |
-[ERRPRT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/errprt_c.html)| No | No |
+[ERRPRT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/errprt_c.html)| Yes | No |
 [ESRCHC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/esrchc_c.html)| Yes | No |
 [ET2LST](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/et2lst_c.html)| Yes | No |
 [ET2UTC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/et2utc_c.html)| Yes | No |
