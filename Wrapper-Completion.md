@@ -297,8 +297,8 @@ Function Name | Written | Tested | Issues |
 [ORDERD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/orderd_c.html)| Yes | No |
 [ORDERI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/orderi_c.html)| Yes | Yes |
 [OSCELT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/oscelt_c.html)| Yes | No |
-[PCKCOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pckcov_c.html)| No | No | Cells
-[PCKFRM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pckfrm_c.html)| No | No | Cells
+[PCKCOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pckcov_c.html)| Yes | No |
+[PCKFRM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pckfrm_c.html)| Yes | No |
 [PCKLOF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pcklof_c.html)| Yes | No |
 [PCKUOF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pckuof_c.html)| Yes | No |
 [PCPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pcpool_c.html)| Yes | No |
