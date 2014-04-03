@@ -335,18 +335,18 @@ Function Name | Written | Tested | Issues |
 [REMOVC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/removc_c.html)| Yes | No |
 [REMOVD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/removd_c.html)| Yes | No |
 [REMOVI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/removi_c.html)| Yes | No |
-[REORDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordc_c.html)| No | No |
-[REORDD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordd_c.html)| No | No |
-[REORDI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordi_c.html)| No | No |
+[REORDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordc_c.html)| Yes | No | Mutable 2d char not working
+[REORDD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordd_c.html)| Yes | No |
+[REORDI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordi_c.html)| Yes | No |
 [REORDL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordl_c.html)| No | No |
 [REPMC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmc_c.html)| No | No |
 [REPMCT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmct_c.html)| No | No |
 [REPMD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmd_c.html)| No | No |
-[REPMF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmf_c.html)| No | No |
-[REPMI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmi_c.html)| No | No |
-[REPMOT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmot_c.html)| No | No |
+[REPMF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmf_c.html)| Yes | No |
+[REPMI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmi_c.html)| Yes | No |
+[REPMOT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmot_c.html)| Yes | No |
 [RESET](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reset_c.html)| Yes | No |
-[RETURN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/return_c.html)| No | No | Not that important I think
+[RETURN_C](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/return_c.html)| Yes | No | Note: the '_c' is retained due to builtin name.
 [ROTATE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/rotate_c.html)| Yes | No |
 [ROTMAT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/rotmat_c.html)| Yes | No |
 [ROTVEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/rotvec_c.html)| Yes | No |
