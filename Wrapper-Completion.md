@@ -244,7 +244,7 @@ Function Name | Written | Tested | Issues |
 [LATSPH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/latsph_c.html)| Yes | No |
 [LCASE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lcase_c.html)| Yes | No |
 [LDPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ldpool_c.html)| Yes | Yes |
-[LMPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lmpool_c.html)| No | No | 2d char arrays, possible can write this now...
+[LMPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lmpool_c.html)| Yes | No | 
 [LPARSE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lparse_c.html)| No | No |
 [LPARSM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lparsm_c.html)| No | No |
 [LPARSS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lparss_c.html)| No | No |
