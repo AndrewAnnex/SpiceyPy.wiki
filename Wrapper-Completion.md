@@ -338,10 +338,10 @@ Function Name | Written | Tested | Issues |
 [REORDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordc_c.html)| Yes | No | Mutable 2d char not working
 [REORDD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordd_c.html)| Yes | No |
 [REORDI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordi_c.html)| Yes | No |
-[REORDL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordl_c.html)| No | No |
-[REPMC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmc_c.html)| No | No |
-[REPMCT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmct_c.html)| No | No |
-[REPMD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmd_c.html)| No | No |
+[REORDL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordl_c.html)| No | No | Oddly, I need a boolean array. 
+[REPMC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmc_c.html)| Yes | No |
+[REPMCT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmct_c.html)| Yes | No |
+[REPMD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmd_c.html)| Yes | No |
 [REPMF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmf_c.html)| Yes | No |
 [REPMI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmi_c.html)| Yes | No |
 [REPMOT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmot_c.html)| Yes | No |
