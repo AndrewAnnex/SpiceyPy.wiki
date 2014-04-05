@@ -346,7 +346,7 @@ Function Name | Written | Tested | Issues |
 [REPMI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmi_c.html)| Yes | No |
 [REPMOT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/repmot_c.html)| Yes | No |
 [RESET](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reset_c.html)| Yes | No |
-[RETURN_C](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/return_c.html)| Yes | No | Note: the '_c' is retained due to builtin name.
+[RETURN_C](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/return_c.html)| Yes | No | Important: the '_c' is retained due to builtin name.
 [ROTATE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/rotate_c.html)| Yes | No |
 [ROTMAT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/rotmat_c.html)| Yes | No |
 [ROTVEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/rotvec_c.html)| Yes | No |
