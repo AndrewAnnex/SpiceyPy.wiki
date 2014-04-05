@@ -377,7 +377,7 @@ Function Name | Written | Tested | Issues |
 [SPHCYL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sphcyl_c.html)| Yes | Yes |
 [SPHLAT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sphlat_c.html)| Yes | Yes |
 [SPHREC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sphrec_c.html)| Yes | Yes |
-[SPK14A](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spk14a_c.html)| No | No | array [] as argument, not sure if I have delt with this yet...
+[SPK14A](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spk14a_c.html)| Yes | No |
 [SPK14B](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spk14b_c.html)| Yes | No |
 [SPK14E](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spk14e_c.html)| Yes | No |
 [SPKACS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkacs_c.html)| Yes | No |
