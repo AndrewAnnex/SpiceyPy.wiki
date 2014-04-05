@@ -367,7 +367,7 @@ Function Name | Written | Tested | Issues |
 [SDIFF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sdiff_c.html)| Yes | No |
 [SET](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/set_c.html)| Yes | No |
 [SETMSG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/setmsg_c.html)| Yes | No |
-[SHELLC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/shellc_c.html)| Yes | No | Not Working, mutable char arrays are currently a problem
+[SHELLC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/shellc_c.html)| Yes | No | It is now working? This might be another working mutable 2d char array
 [SHELLD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/shelld_c.html)| Yes | No |
 [SHELLI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/shelli_c.html)| Yes | No |
 [SIGERR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sigerr_c.html)| Yes | No |
