@@ -197,13 +197,13 @@ Function Name | Written | Tested | Issues |
 [GFREPU](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfrepu_c.html)| Yes | No |
 [GFRFOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfrfov_c.html)| Yes | No |
 [GFRR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfrr_c.html)| Yes | No |
-[GFSEP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsep_c.html)| No | No | Cells
-[GFSNTC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsntc_c.html)| No | No | Cells
+[GFSEP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsep_c.html)| Yes | No |
+[GFSNTC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsntc_c.html)| Yes | No |
 [GFSSTP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsstp_c.html)| Yes | No |
 [GFSTEP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfstep_c.html)| Yes | No |
-[GFSUBC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsubc_c.html)| No | No | Cells
-[GFTFOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gftfov_c.html)| No | No | Cells
-[GFUDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfuds_c.html)| No | No | Cells
+[GFSUBC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsubc_c.html)| No | No |
+[GFTFOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gftfov_c.html)| No | No |
+[GFUDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfuds_c.html)| No | No | Call backs
 [GIPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gipool_c.html)| Yes | Yes |
 [GNPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gnpool_c.html)| No | No |
 [HALFPI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/halfpi_c.html)| Yes | Yes |
