@@ -178,7 +178,7 @@ Function Name | Written | Tested | Issues |
 [GDPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gdpool_c.html)| Yes | No |
 [GEOREC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/georec_c.html)| Yes | No |
 [GETCML](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/getcml_c.html)| No | No | Not really needed in python?
-[GETELM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/getelm_c.html)| No | No |
+[GETELM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/getelm_c.html)| Yes | No |
 [GETFAT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/getfat_c.html)| Yes | No |
 [GETFOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/getfov_c.html)| Yes | Yes |
 [GETMSG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/getmsg_c.html)| Yes | No |
