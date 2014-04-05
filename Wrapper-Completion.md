@@ -61,13 +61,13 @@ Function Name | Written | Tested | Issues |
 [CYLLAT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cyllat_c.html)| Yes | No |
 [CYLREC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cylrec_c.html)| Yes | No |
 [CYLSPH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cylsph_c.html)| Yes | No |
-[DAFAC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafac_c.html)| No | No |
+[DAFAC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafac_c.html)| Yes | No |
 [DAFBBS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafbbs_c.html)| Yes | No |
 [DAFBFS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafbfs_c.html)| Yes | No |
 [DAFCLS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafcls_c.html)| Yes | No |
 [DAFCS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafcs_c.html)| Yes | No |
 [DAFDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafdc_c.html)| Yes | No |
-[DAFEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafec_c.html)| No | No |
+[DAFEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafec_c.html)| Yes | No |
 [DAFFNA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/daffna_c.html)| Yes | No |
 [DAFFPA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/daffpa_c.html)| Yes | No |
 [DAFGDA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgda_c.html)| Yes | No |
