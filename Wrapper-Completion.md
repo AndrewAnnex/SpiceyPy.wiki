@@ -245,9 +245,9 @@ Function Name | Written | Tested | Issues |
 [LCASE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lcase_c.html)| Yes | No |
 [LDPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ldpool_c.html)| Yes | Yes |
 [LMPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lmpool_c.html)| Yes | No | 
-[LPARSE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lparse_c.html)| No | No |
-[LPARSM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lparsm_c.html)| No | No |
-[LPARSS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lparss_c.html)| No | No |
+[LPARSE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lparse_c.html)| Yes | No |
+[LPARSM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lparsm_c.html)| Yes | No |
+[LPARSS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lparss_c.html)| Yes | No | This is not working yet.
 [LSPCN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lspcn_c.html)| Yes | No |
 [LSTLEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstlec_c.html)| Yes | No | 
 [LSTLED](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstled_c.html)| Yes | No |
