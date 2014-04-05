@@ -335,7 +335,7 @@ Function Name | Written | Tested | Issues |
 [REMOVC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/removc_c.html)| Yes | No |
 [REMOVD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/removd_c.html)| Yes | No |
 [REMOVI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/removi_c.html)| Yes | No |
-[REORDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordc_c.html)| Yes | No | Mutable 2d char not working
+[REORDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordc_c.html)| Yes | No | This is not working, not sure why, as shellc does work and that function does something very similar.
 [REORDD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordd_c.html)| Yes | No |
 [REORDI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordi_c.html)| Yes | No |
 [REORDL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordl_c.html)| No | No | Oddly, I need a boolean array. 
