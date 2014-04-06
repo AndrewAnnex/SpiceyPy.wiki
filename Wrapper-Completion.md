@@ -205,7 +205,7 @@ Function Name | Written | Tested | Issues |
 [GFTFOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gftfov_c.html)| Yes | No |
 [GFUDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfuds_c.html)| No | No | Call backs
 [GIPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gipool_c.html)| Yes | Yes |
-[GNPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gnpool_c.html)| No | No |
+[GNPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gnpool_c.html)| Yes | No |
 [HALFPI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/halfpi_c.html)| Yes | Yes |
 [HX2DP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/hx2dp_c.html)| Yes | No |
 [IDENT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ident_c.html)| Yes | Yes |
