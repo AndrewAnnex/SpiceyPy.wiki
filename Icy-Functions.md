@@ -1,6 +1,6 @@
 Functions contained in Icy, which is what SpicePy should cover.
-|Function Name|
-|-------------|
+Function Name|
+-------------|
 | APPNDD |
 | APPNDI |
 | AXISAR |
