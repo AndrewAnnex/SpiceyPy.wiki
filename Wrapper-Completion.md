@@ -139,7 +139,7 @@ Function Name | Written | Tested | Issues |
 [EKOPR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekopr_c.html)| Yes | No |
 [EKOPS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekops_c.html)| Yes | No |
 [EKOPW](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekopw_c.html)| Yes | No |
-[EKPSEL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekpsel_c.html)| No | No |
+[EKPSEL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekpsel_c.html)| Yes | No |
 [EKRCEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekrcec_c.html)| Yes | No |
 [EKRCED](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekrced_c.html)| Yes | No |
 [EKRCEI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekrcei_c.html)| Yes | No |
