@@ -177,7 +177,7 @@ Function Name | Written | Tested | Issues |
 [GCPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gcpool_c.html)| Yes | No |
 [GDPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gdpool_c.html)| Yes | No |
 [GEOREC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/georec_c.html)| Yes | No |
-[GETCML](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/getcml_c.html)| Skipped | No | Not needed. python?
+[GETCML](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/getcml_c.html)| Skipped | Skipped | Not needed.
 [GETELM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/getelm_c.html)| Yes | No |
 [GETFAT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/getfat_c.html)| Yes | No |
 [GETFOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/getfov_c.html)| Yes | Yes |
@@ -265,12 +265,12 @@ Function Name | Written | Tested | Issues |
 [M2Q](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/m2q_c.html)| Yes | No |
 [MATCHI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/matchi_c.html)| Yes | No |
 [MATCHW](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/matchw_c.html)| Yes | No |
-[MAXD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/maxd_c.html)| Skipped | No | Not needed.
-[MAXI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/maxi_c.html)| Skipped  | No | Not needed.
+[MAXD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/maxd_c.html)| Skipped | Skipped | Not needed.
+[MAXI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/maxi_c.html)| Skipped  | Skipped | Not needed.
 [MEQU](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/mequ_c.html)| Yes | Yes |
 [MEQUG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/mequg_c.html)| Yes | Yes |
-[MIND](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/mind_c.html)| Skipped | No | Not needed.
-[MINI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/mini_c.html)| Skipped | No | Not needed.
+[MIND](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/mind_c.html)| Skipped | Skipped | Not needed.
+[MINI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/mini_c.html)| Skipped | Skipped | Not needed.
 [MTXM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/mtxm_c.html)| Yes | Yes |
 [MTXMG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/mtxmg_c.html)| Yes | No |
 [MTXV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/mtxv_c.html)| Yes | No |
@@ -312,12 +312,12 @@ Function Name | Written | Tested | Issues |
 [PL2PSV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pl2psv_c.html)| Yes | No |
 [POS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pos_c.html)| Yes | Yes |
 [POSR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/posr_c.html)| Yes | Yes |
-[PROMPT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/prompt_c.html)| Skipped | Non | Not needed.
+[PROMPT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/prompt_c.html)| Skipped | Skipped | Not needed.
 [PROP2B](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/prop2b_c.html)| Yes | No |
 [PRSDP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/prsdp_c.html)| Yes | No |
 [PRSINT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/prsint_c.html)| Yes | No |
 [PSV2PL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/psv2pl_c.html)| Yes | No |
-[PUTCML](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/putcml_c.html)| Skipped | No | Not needed.
+[PUTCML](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/putcml_c.html)| Skipped | Skipped | Not needed.
 [PXFORM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pxform_c.html)| Yes | No |
 [Q2M](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/q2m_c.html)| Yes | Yes |
 [QDQ2AV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/qdq2av_c.html)| Yes | No |
