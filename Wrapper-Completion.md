@@ -80,7 +80,7 @@ Function Name | Written | Tested | Issues |
 [DAFRDA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafrda_c.html)| No | No | Deprecated function
 [DAFRFR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafrfr_c.html)| Yes | No |
 [DAFRS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafrs_c.html)| Yes | No |
-[DAFUS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafus_c.html)| No | No |
+[DAFUS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafus_c.html)| Yes | No |
 [DASAC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dasac_c.html)| Yes | No |
 [DASCLS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dascls_c.html)| Yes | No |
 [DASEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dasec_c.html)| Yes | No |
