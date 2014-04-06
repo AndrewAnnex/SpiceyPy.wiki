@@ -237,7 +237,7 @@ Function Name | Written | Tested | Issues |
 [KDATA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/kdata_c.html)| Yes | No |
 [KINFO](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/kinfo_c.html)| Yes | No |
 [KTOTAL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ktotal_c.html)| Yes | Yes |
-[KXTRCT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/kxtrct_c.html)| No | No | Not needed
+[KXTRCT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/kxtrct_c.html)| Yes | No |
 [LASTNB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lastnb_c.html)| Yes | No |
 [LATCYL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/latcyl_c.html)| Yes | No |
 [LATREC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/latrec_c.html)| Yes | No |
