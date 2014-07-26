@@ -16,7 +16,7 @@ Function Name | Written | Tested | Issues |
 [B1900](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/b1900_c.html)| Yes | Yes |
 [B1950](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/b1950_c.html)| Yes | Yes |
 [BADKPV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/badkpv_c.html)| Yes | No |
-[BLTFRM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/bltfrm_c.html)| No | No |
+[BLTFRM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/bltfrm_c.html)| Yes | No |
 [BODC2N](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/bodc2n_c.html)| Yes | Yes |
 [BODC2S](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/bodc2s_c.html)| Yes | Yes |
 [BODDEF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/boddef_c.html)| Yes | Yes |
@@ -34,7 +34,7 @@ Function Name | Written | Tested | Issues |
 [BSRCHD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/bsrchd_c.html)| Yes | Yes |
 [BSRCHI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/bsrchi_c.html)| Yes | Yes |
 [CARD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/card_c.html)| Yes | Yes |
-[CCIFRM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ccifrm_c.html)| No | No |
+[CCIFRM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ccifrm_c.html)| Yes | No |
 [CGV2EL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cgv2el_c.html)| Yes | Yes |
 [CHKIN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/chkin_c.html)| Yes | No |
 [CHKOUT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/chkout_c.html)| Yes | No |
@@ -74,7 +74,7 @@ Function Name | Written | Tested | Issues |
 [DAFFNA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/daffna_c.html)| Yes | No |
 [DAFFPA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/daffpa_c.html)| Yes | No |
 [DAFGDA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgda_c.html)| Yes | No |
-[DAFGH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgh_c.html)| No | No |
+[DAFGH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgh_c.html)| Yes | No |
 [DAFGN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgn_c.html)| Yes | No |
 [DAFGS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgs_c.html)| Yes | No | is this a valid way of getting a double array back?
 [DAFGSR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgsr_c.html)| Yes | No |
