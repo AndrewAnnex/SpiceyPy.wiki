@@ -248,7 +248,7 @@ Function Name | Written | Tested | Issues |
 [KCLEAR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/kclear_c.html)| Yes | Yes |
 [KDATA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/kdata_c.html)| Yes | No |
 [KINFO](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/kinfo_c.html)| Yes | No |
-[KPLFRM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/kplfrm_c.html)| No | No |
+[KPLFRM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/kplfrm_c.html)| Yes | No |
 [KTOTAL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ktotal_c.html)| Yes | Yes |
 [KXTRCT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/kxtrct_c.html)| Yes | No |
 [LASTNB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lastnb_c.html)| Yes | No |
