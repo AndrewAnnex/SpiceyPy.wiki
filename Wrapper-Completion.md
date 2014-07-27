@@ -116,7 +116,7 @@ Function Name | Written | Tested | Issues |
 [DVPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dvpool_c.html)| Yes | No |
 [DVSEP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dvsep_c.html)| Yes | No |
 [EDLIMB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/edlimb_c.html)| Yes | Yes |
-[EDTERM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/edterm_c.html)| No | No |
+[EDTERM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/edterm_c.html)| Yes | No |
 [EKACEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekacec_c.html)| Yes | No |
 [EKACED](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekaced_c.html)| Yes | No |
 [EKACEI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekacei_c.html)| Yes | No |
@@ -303,7 +303,7 @@ Function Name | Written | Tested | Issues |
 [NPLNPT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/nplnpt_c.html)| Yes | Yes |
 [NVC2PL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/nvc2pl_c.html)| Yes | Yes |
 [NVP2PL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/nvp2pl_c.html)| Yes | No |
-[OCCULT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/occult_c.html)| No | No |
+[OCCULT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/occult_c.html)| Yes | No |
 [ORDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ordc_c.html)| Yes | No |
 [ORDD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ordd_c.html)| Yes | No |
 [ORDI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ordi_c.html)| Yes | No |
@@ -318,7 +318,7 @@ Function Name | Written | Tested | Issues |
 [PCPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pcpool_c.html)| Yes | No |
 [PDPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pdpool_c.html)| Yes | No |
 [PGRREC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pgrrec_c.html)| Yes | No |
-[PHASEQ](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/phaseq_c.html)| No | Yes |
+[PHASEQ](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/phaseq_c.html)| No | No |
 [PI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pi_c.html)| Yes | Yes |
 [PIPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pipool_c.html)| Yes | No |
 [PJELPL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pjelpl_c.html)| Yes | No |
@@ -334,7 +334,7 @@ Function Name | Written | Tested | Issues |
 [PSV2PL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/psv2pl_c.html)| Yes | No |
 [PUTCML](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/putcml_c.html)| Skipped | Skipped | Not needed.
 [PXFORM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pxform_c.html)| Yes | No |
-[PXFRM2](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pxfrm2_c.html)| No | No |
+[PXFRM2](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pxfrm2_c.html)| Yes | No |
 [Q2M](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/q2m_c.html)| Yes | Yes |
 [QCKTRC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/qcktrc_c.html)| No | No |
 [QDQ2AV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/qdq2av_c.html)| Yes | No |
@@ -403,10 +403,10 @@ Function Name | Written | Tested | Issues |
 [SPKAPS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkaps_c.html)| Yes | No |
 [SPKCLS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcls_c.html)| Yes | No |
 [SPKCOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcov_c.html)| Yes | No |
-[SPKCPO](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcpo_c.html)| No | No |
-[SPKCPT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcpt_c.html)| No | No |
-[SPKCVO](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcvo_c.html)| No | No |
-[SPKCVT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcvt_c.html)| No | No |
+[SPKCPO](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcpo_c.html)| Yes | No |
+[SPKCPT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcpt_c.html)| Yes | No |
+[SPKCVO](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcvo_c.html)| Yes | No |
+[SPKCVT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcvt_c.html)| Yes | No |
 [SPKEZ](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkez_c.html)| Yes | No |
 [SPKEZP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkezp_c.html)| Yes | No |
 [SPKEZR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkezr_c.html)| Yes | No |
@@ -419,7 +419,7 @@ Function Name | Written | Tested | Issues |
 [SPKOPN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkopn_c.html)| Yes | No |
 [SPKPDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpds_c.html)| Yes | No |
 [SPKPOS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpos_c.html)| Yes | No | Roughly vectorized function... Need better way
-[SPKPVN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpvn_c.html)| No | No |
+[SPKPVN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpvn_c.html)| Yes | No |
 [SPKSFS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spksfs_c.html)| No | No |
 [SPKSSB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkssb_c.html)| Yes | No |
 [SPKSUB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spksub_c.html)| Yes | No |
@@ -474,7 +474,7 @@ Function Name | Written | Tested | Issues |
 [UCRSS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ucrss_c.html)| Yes | No |
 [UDDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/uddc_c.html)| No | No | callback
 [UDDF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/uddf_c.html)| No | No | callback
-[UDF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/udf_c.html)| No | No | callback
+[UDF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/udf_c.html)| Yes | No | callback
 [UNION](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/union_c.html)| Yes | No | 
 [UNITIM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/unitim_c.html)| Yes | No |
 [UNLOAD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/unload_c.html)| Yes | No |
@@ -538,7 +538,7 @@ Function Name | Written | Tested | Issues |
 [WNVALD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wnvald_c.html)| Yes | No |
 [XF2EUL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/xf2eul_c.html)| Yes | No |
 [XF2RAV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/xf2rav_c.html)| Yes | No |
-[XFMSTA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/xfmsta_c.html)| No | No |
+[XFMSTA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/xfmsta_c.html)| Yes | No |
 [XPOSE6](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/xpose6_c.html)| Yes | No |
 [XPOSE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/xpose_c.html)| Yes | Yes |
 [XPOSEG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/xposeg_c.html)| Yes | No |
