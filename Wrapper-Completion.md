@@ -318,7 +318,7 @@ Function Name | Written | Tested | Issues |
 [PCPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pcpool_c.html)| Yes | No |
 [PDPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pdpool_c.html)| Yes | No |
 [PGRREC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pgrrec_c.html)| Yes | No |
-[PHASEQ](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/phaseq_c.html)| No | No |
+[PHASEQ](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/phaseq_c.html)| Yes | No |
 [PI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pi_c.html)| Yes | Yes |
 [PIPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pipool_c.html)| Yes | No |
 [PJELPL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pjelpl_c.html)| Yes | No |
@@ -420,7 +420,7 @@ Function Name | Written | Tested | Issues |
 [SPKPDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpds_c.html)| Yes | No |
 [SPKPOS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpos_c.html)| Yes | No | Roughly vectorized function... Need better way
 [SPKPVN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpvn_c.html)| Yes | No |
-[SPKSFS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spksfs_c.html)| No | No |
+[SPKSFS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spksfs_c.html)| Yes | No |
 [SPKSSB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkssb_c.html)| Yes | No |
 [SPKSUB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spksub_c.html)| Yes | No |
 [SPKUDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkuds_c.html)| Yes | No |
@@ -463,8 +463,8 @@ Function Name | Written | Tested | Issues |
 [TPARSE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/tparse_c.html)| Yes | No |
 [TPICTR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/tpictr_c.html)| Yes | No |
 [TRACE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/trace_c.html)| Yes | No |
-[TRCDEP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/trcdep_c.html)| No | No |
-[TRCNAM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/trcnam_c.html)| No | No |
+[TRCDEP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/trcdep_c.html)| Yes | No |
+[TRCNAM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/trcnam_c.html)| Yes | No |
 [TRCOFF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/trcoff_c.html)| Yes | No |
 [TSETYR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/tsetyr_c.html)| Yes | No |
 [TWOPI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/twopi_c.html)| Yes | Yes |
