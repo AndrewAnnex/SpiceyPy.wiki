@@ -48,8 +48,8 @@ Function Name | Written | Tested | Issues |
 [CKOPN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckopn_c.html)| Yes | No |
 [CKUPF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckupf_c.html)| Yes | No |
 [CKW01](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckw01_c.html)| Yes | Yes |
-[CKW02](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckw02_c.html)| Yes | No |
-[CKW03](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckw03_c.html)| Yes | No |
+[CKW02](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckw02_c.html)| Yes | Yes |
+[CKW03](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckw03_c.html)| Yes | Yes |
 [CKW05](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckw05_c.html)| No | No | Ck05 type not made yet
 [CLIGHT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/clight_c.html)| Yes | Yes |
 [CLPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/clpool_c.html)| Yes | Yes |
@@ -425,14 +425,14 @@ Function Name | Written | Tested | Issues |
 [SPKSUB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spksub_c.html)| Yes | No |
 [SPKUDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkuds_c.html)| Yes | No |
 [SPKUEF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkuef_c.html)| Yes | No |
-[SPKW02](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw02_c.html)| Yes | No |
-[SPKW03](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw03_c.html)| Yes | No |
-[SPKW05](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw05_c.html)| Yes | No |
-[SPKW08](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw08_c.html)| Yes | No |
-[SPKW09](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw09_c.html)| Yes | No |
-[SPKW10](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw10_c.html)| Yes | No |
-[SPKW12](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw12_c.html)| Yes | No |
-[SPKW13](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw13_c.html)| Yes | No |
+[SPKW02](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw02_c.html)| Yes | Yes |
+[SPKW03](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw03_c.html)| Yes | Yes |
+[SPKW05](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw05_c.html)| Yes | Yes |
+[SPKW08](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw08_c.html)| Yes | Yes |
+[SPKW09](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw09_c.html)| Yes | Yes |
+[SPKW10](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw10_c.html)| Yes | Yes |
+[SPKW12](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw12_c.html)| Yes | Yes |
+[SPKW13](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw13_c.html)| Yes | Yes |
 [SPKW15](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw15_c.html)| Yes | No |
 [SPKW17](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw17_c.html)| Yes | No |
 [SPKW18](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw18_c.html)| No | No |
