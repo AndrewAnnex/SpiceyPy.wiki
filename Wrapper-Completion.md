@@ -199,7 +199,7 @@ Function Name | Written | Tested | Issues |
 [GFINTH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfinth_c.html)| Yes | No |
 [GFOCCE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfocce_c.html)| No | No | Cells, also callbacks?
 [GFOCLT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfoclt_c.html)| Yes | No | 
-[GFPA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfpa_c.html)| No | No |
+[GFPA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfpa_c.html)| Yes | Yes |
 [GFPOSC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfposc_c.html)| Yes | No |  
 [GFREFN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfrefn_c.html)| Yes | No |
 [GFREPF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfrepf_c.html)| Yes | No |
