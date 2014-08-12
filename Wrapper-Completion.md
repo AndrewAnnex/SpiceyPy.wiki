@@ -352,7 +352,7 @@ Function Name | Written | Tested | Issues |
 [REMOVC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/removc_c.html)| Yes | No |
 [REMOVD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/removd_c.html)| Yes | Yes |
 [REMOVI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/removi_c.html)| Yes | Yes |
-[REORDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordc_c.html)| Yes | Yes | This is not working, not sure why, as shellc does work and that function does something very similar.
+[REORDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordc_c.html)| Yes | Yes | 
 [REORDD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordd_c.html)| Yes | Yes |
 [REORDI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordi_c.html)| Yes | Yes |
 [REORDL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/reordl_c.html)| Yes | Yes |
@@ -384,7 +384,7 @@ Function Name | Written | Tested | Issues |
 [SDIFF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sdiff_c.html)| Yes | No |
 [SET](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/set_c.html)| Yes | No |
 [SETMSG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/setmsg_c.html)| Yes | No |
-[SHELLC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/shellc_c.html)| Yes | Yes | It is now working? This might be another working mutable 2d char array
+[SHELLC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/shellc_c.html)| Yes | Yes | This might be another working mutable 2d char array
 [SHELLD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/shelld_c.html)| Yes | Yes |
 [SHELLI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/shelli_c.html)| Yes | Yes |
 [SIGERR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sigerr_c.html)| Yes | No |
@@ -418,7 +418,7 @@ Function Name | Written | Tested | Issues |
 [SPKOPA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkopa_c.html)| Yes | No |
 [SPKOPN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkopn_c.html)| Yes | No |
 [SPKPDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpds_c.html)| Yes | No |
-[SPKPOS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpos_c.html)| Yes | Yes | Roughly vectorized function... Need better way
+[SPKPOS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpos_c.html)| Yes | Yes | 
 [SPKPVN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpvn_c.html)| Yes | No |
 [SPKSFS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spksfs_c.html)| Yes | No |
 [SPKSSB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkssb_c.html)| Yes | Yes |
@@ -507,7 +507,7 @@ Function Name | Written | Tested | Issues |
 [VPROJ](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/vproj_c.html)| Yes | Yes |
 [VREL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/vrel_c.html)| Yes | Yes |
 [VRELG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/vrelg_c.html)| Yes | Yes |
-[VROTV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/vrotv_c.html)| Yes | Yes | Just a note: halfpi is not exactly reprentable in IEEE 754 notation,
+[VROTV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/vrotv_c.html)| Yes | Yes | halfpi is not exactly reprentable in IEEE 754 notation,
 [VSCL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/vscl_c.html)| Yes | Yes |
 [VSCLG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/vsclg_c.html)| Yes | Yes |
 [VSEP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/vsep_c.html)| Yes | Yes |
