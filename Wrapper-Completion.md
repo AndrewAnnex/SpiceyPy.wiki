@@ -9,7 +9,7 @@
 
 Function Name | Written | Tested | Issues |
 |:-------:|:-------:|:-------:|:-------:|
-[APPNDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/appndc_c.html)| Yes | No |
+[APPNDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/appndc_c.html)|  Yes  |  No  |
 [APPNDD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/appndd_c.html)| Yes | Yes |
 [APPNDI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/appndi_c.html)| Yes | Yes |
 [AXISAR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/axisar_c.html)| Yes | Yes |
