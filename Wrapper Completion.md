@@ -45,7 +45,7 @@ Function Name | Written | Tested | Issues |
 [CKGPAV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckgpav_c.html)| Yes | No |
 [CKLPF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cklpf_c.html)| Yes | No |
 [CKOBJ](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckobj_c.html)| Yes | No |
-[CKOPN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckopn_c.html)| Yes | No |
+[CKOPN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckopn_c.html)| Yes | Yes |
 [CKUPF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckupf_c.html)| Yes | No |
 [CKW01](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckw01_c.html)| Yes | Yes |
 [CKW02](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckw02_c.html)| Yes | Yes |
@@ -233,7 +233,7 @@ Function Name | Written | Tested | Issues |
 [INTMAX](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/intmax_c.html)| Yes | Yes |
 [INTMIN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/intmin_c.html)| Yes | Yes |
 [INVERT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/invert_c.html)| Yes | Yes |
-[INVORT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/invort_c.html)| Yes | No |
+[INVORT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/invort_c.html)| Yes | Yes |
 [ISORDV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/isordv_c.html)| Yes | Yes |
 [ISRCHC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/isrchc_c.html)| Yes | Yes |
 [ISRCHD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/isrchd_c.html)| Yes | Yes |
