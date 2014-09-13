@@ -538,7 +538,7 @@ Function Name | Written | Tested | Issues |
 [WNVALD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/wnvald_c.html)| Yes | Yes |
 [XF2EUL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/xf2eul_c.html)| Yes | Yes |
 [XF2RAV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/xf2rav_c.html)| Yes | Yes |
-[XFMSTA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/xfmsta_c.html)| Yes | No |
+[XFMSTA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/xfmsta_c.html)| Yes | Yes |
 [XPOSE6](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/xpose6_c.html)| Yes | Yes |
 [XPOSE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/xpose_c.html)| Yes | Yes |
 [XPOSEG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/xposeg_c.html)| Yes | Yes |
