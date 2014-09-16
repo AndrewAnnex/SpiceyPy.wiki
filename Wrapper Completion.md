@@ -334,7 +334,7 @@ Function Name | Written | Tested | Issues |
 [PSV2PL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/psv2pl_c.html)| Yes | Yes |
 [PUTCML](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/putcml_c.html)| Skipped | Skipped | Not needed.
 [PXFORM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pxform_c.html)| Yes | Yes |
-[PXFRM2](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pxfrm2_c.html)| Yes | Yes |
+[PXFRM2](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pxfrm2_c.html)| Yes | No |
 [Q2M](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/q2m_c.html)| Yes | Yes |
 [QCKTRC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/qcktrc_c.html)| Yes | Yes |
 [QDQ2AV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/qdq2av_c.html)| Yes | Yes |
