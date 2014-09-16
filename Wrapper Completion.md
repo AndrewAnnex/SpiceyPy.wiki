@@ -260,7 +260,7 @@ Function Name | Written | Tested | Issues |
 [LMPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lmpool_c.html)| Yes | Yes | 
 [LPARSE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lparse_c.html)| Yes | Yes |
 [LPARSM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lparsm_c.html)| Yes | Yes |
-[LPARSS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lparss_c.html)| Yes | No |
+[LPARSS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lparss_c.html)| Yes | Yes |
 [LSPCN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lspcn_c.html)| Yes | Yes |
 [LSTLEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstlec_c.html)| Yes | Yes | 
 [LSTLED](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lstled_c.html)| Yes | Yes |
