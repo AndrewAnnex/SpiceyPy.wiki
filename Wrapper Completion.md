@@ -402,11 +402,11 @@ Function Name | Written | Tested | Issues |
 [SPKAPP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkapp_c.html)| Yes | Yes |
 [SPKAPS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkaps_c.html)| Yes | Yes |
 [SPKCLS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcls_c.html)| Yes | No |
-[SPKCOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcov_c.html)| Yes | No |
-[SPKCPO](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcpo_c.html)| Yes | No |
-[SPKCPT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcpt_c.html)| Yes | No |
-[SPKCVO](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcvo_c.html)| Yes | No |
-[SPKCVT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcvt_c.html)| Yes | No |
+[SPKCOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcov_c.html)| Yes | Yes |
+[SPKCPO](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcpo_c.html)| Yes | Yes |
+[SPKCPT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcpt_c.html)| Yes | Yes |
+[SPKCVO](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcvo_c.html)| Yes | Yes |
+[SPKCVT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkcvt_c.html)| Yes | Yes |
 [SPKEZ](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkez_c.html)| Yes | Yes |
 [SPKEZP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkezp_c.html)| Yes | Yes |
 [SPKEZR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkezr_c.html)| Yes | Yes |
@@ -420,7 +420,7 @@ Function Name | Written | Tested | Issues |
 [SPKPDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpds_c.html)| Yes | No |
 [SPKPOS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpos_c.html)| Yes | Yes | 
 [SPKPVN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkpvn_c.html)| Yes | Yes |
-[SPKSFS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spksfs_c.html)| Yes | No |
+[SPKSFS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spksfs_c.html)| Yes | Yes |
 [SPKSSB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkssb_c.html)| Yes | Yes |
 [SPKSUB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spksub_c.html)| Yes | No |
 [SPKUDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkuds_c.html)| Yes | No |
