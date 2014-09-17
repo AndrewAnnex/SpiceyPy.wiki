@@ -68,18 +68,18 @@ Function Name | Written | Tested | Issues |
 [DAFBBS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafbbs_c.html)| Yes | Yes |
 [DAFBFS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafbfs_c.html)| Yes | Yes |
 [DAFCLS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafcls_c.html)| Yes | Yes |
-[DAFCS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafcs_c.html)| Yes | No |
+[DAFCS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafcs_c.html)| Yes | Yes |
 [DAFDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafdc_c.html)| Yes | No |
 [DAFEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafec_c.html)| Yes | Yes |
 [DAFFNA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/daffna_c.html)| Yes | Yes |
 [DAFFPA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/daffpa_c.html)| Yes | Yes |
 [DAFGDA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgda_c.html)| Yes | Yes |
-[DAFGH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgh_c.html)| Yes | No |
+[DAFGH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgh_c.html)| Yes | Yes |
 [DAFGN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgn_c.html)| Yes | Yes |
 [DAFGS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgs_c.html)| Yes | Yes | is this a valid way of getting a double array back?
 [DAFGSR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgsr_c.html)| Yes | No |
 [DAFOPR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafopr_c.html)| Yes | Yes |
-[DAFOPW](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafopw_c.html)| Yes | No |
+[DAFOPW](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafopw_c.html)| Yes | Yes |
 [DAFPS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafps_c.html)| Yes | No |
 [DAFRDA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafrda_c.html)| Yes | No |
 [DAFRFR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafrfr_c.html)| Yes | Yes |
