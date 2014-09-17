@@ -451,7 +451,7 @@ Function Name | Written | Tested | Issues |
 [SUMAI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sumai_c.html)| Yes | Yes |
 [SURFNM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/surfnm_c.html)| Yes | Yes |
 [SURFPT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/surfpt_c.html)| Yes | Yes |
-[SURFPV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/surfpv_c.html)| Yes | No |
+[SURFPV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/surfpv_c.html)| Yes | Yes |
 [SWPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/swpool_c.html)| Yes | No |
 [SXFORM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sxform_c.html)| Yes | Yes |
 [SZPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/szpool_c.html)| Yes | Yes |
