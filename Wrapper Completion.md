@@ -394,9 +394,9 @@ Function Name | Written | Tested | Issues |
 [SPHCYL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sphcyl_c.html)| Yes | Yes |
 [SPHLAT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sphlat_c.html)| Yes | Yes |
 [SPHREC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sphrec_c.html)| Yes | Yes |
-[SPK14A](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spk14a_c.html)| Yes | No |
-[SPK14B](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spk14b_c.html)| Yes | No |
-[SPK14E](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spk14e_c.html)| Yes | No |
+[SPK14A](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spk14a_c.html)| Yes | Yes |
+[SPK14B](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spk14b_c.html)| Yes | Yes |
+[SPK14E](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spk14e_c.html)| Yes | Yes |
 [SPKACS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkacs_c.html)| Yes | Yes |
 [SPKAPO](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkapo_c.html)| Yes | Yes |
 [SPKAPP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkapp_c.html)| Yes | Yes |
