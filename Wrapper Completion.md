@@ -116,7 +116,7 @@ Function Name | Written | Tested | Issues |
 [DVPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dvpool_c.html)| Yes | Yes |
 [DVSEP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dvsep_c.html)| Yes | Yes |
 [EDLIMB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/edlimb_c.html)| Yes | Yes |
-[EDTERM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/edterm_c.html)| Yes | No |
+[EDTERM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/edterm_c.html)| Yes | Yes |
 [EKACEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekacec_c.html)| Yes | No |
 [EKACED](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekaced_c.html)| Yes | No |
 [EKACEI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekacei_c.html)| Yes | No |
@@ -221,8 +221,8 @@ Function Name | Written | Tested | Issues |
 [HALFPI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/halfpi_c.html)| Yes | Yes |
 [HX2DP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/hx2dp_c.html)| Yes | Yes |
 [IDENT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ident_c.html)| Yes | Yes |
-[ILLUM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/illum_c.html)| Yes | No |
-[ILUMIN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ilumin_c.html)| Yes | No |
+[ILLUM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/illum_c.html)| Yes | Yes |
+[ILUMIN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ilumin_c.html)| Yes | Yes |
 [INEDPL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/inedpl_c.html)| Yes | Yes |
 [INELPL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/inelpl_c.html)| Yes | Yes |
 [INRYPL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/inrypl_c.html)| Yes | Yes |
