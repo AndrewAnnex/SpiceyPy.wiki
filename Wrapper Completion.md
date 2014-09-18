@@ -39,7 +39,7 @@ Function Name | Written | Tested | Issues |
 [CHKIN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/chkin_c.html)| Yes | Yes |
 [CHKOUT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/chkout_c.html)| Yes | Yes |
 [CIDFRM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cidfrm_c.html)| Yes | Yes |
-[CKCLS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckcls_c.html)| Yes | No |
+[CKCLS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckcls_c.html)| Yes | Yes |
 [CKCOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckcov_c.html)| Yes | No | 
 [CKGP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckgp_c.html)| Yes | No |
 [CKGPAV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckgpav_c.html)| Yes | No |
