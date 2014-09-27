@@ -2,8 +2,8 @@
 
 **Written**: Yes if the function wrapper is written, No if it is not written
 
-**Tested**: Most of these functions work as is despite being not tested, but due to editing this page being... tedious, the test field has not been updated for the functions below. Please refer to the [coveralls coverage report](coveralls.io/r/Apollo117/SpiceyPy), also seen as this graphic:
-[![Coverage Status](https://img.shields.io/coveralls/Apollo117/SpiceyPy.svg)](https://coveralls.io/r/Apollo117/SpiceyPy?branch=master)
+**Tested**: Most of these functions work as is despite being not tested, but due to editing this page being... tedious, the test field has not been updated for the functions below. Please refer to the [coveralls coverage report](coveralls.io/r/AndrewAnnex/SpiceyPy), also seen as this graphic:
+[![Coverage Status](https://img.shields.io/coveralls/AndrewAnnex/SpiceyPy.svg)](https://coveralls.io/r/Apollo117/SpiceyPy?branch=master)
 
 **Issues**: Issues or notes for functions.
 
