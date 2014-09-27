@@ -120,20 +120,20 @@ Function Name | Written | Tested | Issues |
 [EKACEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekacec_c.html)| Yes | Yes |
 [EKACED](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekaced_c.html)| Yes | Yes |
 [EKACEI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekacei_c.html)| Yes | Yes |
-[EKACLC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekaclc_c.html)| Yes | No |
+[EKACLC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekaclc_c.html)| Yes | Yes |
 [EKACLD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekacld_c.html)| Yes | Yes |
 [EKACLI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekacli_c.html)| Yes | Yes |
 [EKAPPR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekappr_c.html)| Yes | Yes |
 [EKBSEG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekbseg_c.html)| Yes | Yes |
 [EKCCNT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekccnt_c.html)| Yes | Yes |
-[EKCII](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekcii_c.html)| Yes | No | SpiceEKAttDsc data type
+[EKCII](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekcii_c.html)| Yes | Yes | SpiceEKAttDsc data type
 [EKCLS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekcls_c.html)| Yes | Yes |
 [EKDELR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekdelr_c.html)| Yes | Yes |
 [EKFFLD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekffld_c.html)| Yes | Yes |
 [EKFIND](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekfind_c.html)| Yes | Yes |
-[EKGC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekgc_c.html)| Yes | No |
-[EKGD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekgd_c.html)| Yes | No |
-[EKGI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekgi_c.html)| Yes | No |
+[EKGC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekgc_c.html)| Yes | Yes | Last row not returned
+[EKGD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekgd_c.html)| Yes | Yes |
+[EKGI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekgi_c.html)| Yes | Yes |
 [EKIFLD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekifld_c.html)| Yes | Yes |
 [EKINSR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekinsr_c.html)| Yes | No |
 [EKLEF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/eklef_c.html)| Yes | Yes |
