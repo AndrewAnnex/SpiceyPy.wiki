@@ -2,11 +2,11 @@ Welcome to the SpiceyPy wiki!
 
 The completion of the wrapper can be find here:
 
-[Wrapper Completion](https://github.com/Apollo117/SpiceyPy/wiki/Wrapper-Completion)
+[Wrapper Completion](https://github.com/AndrewAnnex/SpiceyPy/wiki/Wrapper-Completion)
 
 The functions not found in ICY but are in cspice can be found here:
 
-[Unique to CSPICE](https://github.com/Apollo117/SpiceyPy/wiki/Functions-unique-to-CSPICE)
+[Unique to CSPICE](https://github.com/AndrewAnnex/SpiceyPy/wiki/Functions-unique-to-CSPICE)
 
 This may be used as a justification to not implement a function in SpiceyPy as it is simply not needed, but as almost all of those functions have been wrapped successfully it remains to be seen if this will happen.  
 
