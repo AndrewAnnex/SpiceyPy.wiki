@@ -148,7 +148,7 @@ Function Name | Written | Tested | Issues |
 [EKRCEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekrcec_c.html)| Yes | No |
 [EKRCED](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekrced_c.html)| Yes | No |
 [EKRCEI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekrcei_c.html)| Yes | No |
-[EKSSUM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekssum_c.html)| Yes | No |
+[EKSSUM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekssum_c.html)| Yes | Yes |
 [EKTNAM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ektnam_c.html)| Yes | Yes |
 [EKUCEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekucec_c.html)| Yes | No |
 [EKUCED](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ekuced_c.html)| Yes | No |
