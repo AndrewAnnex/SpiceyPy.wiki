@@ -16,7 +16,7 @@ Completed Documentation sections.
 |        L        |Completed|
 |        M        |Completed|
 |        N        |Completed|
-|        O        |Not-Completed|
+|        O        |Completed|
 |        P        |Not-Completed|
 |        Q        |Completed|
 |        R        |Not-Completed|
