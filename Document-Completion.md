@@ -9,8 +9,8 @@ Completed Documentation sections.
 |        E        |Not-Completed|
 |        F        |Completed|
 |        G        |Not-Completed|
-|        H        |Not-Completed|
-|        I        |Not-Completed|
+|        H        |Completed|
+|        I        |Completed|
 |        J        |Completed|
 |        K        |Not-Completed|
 |        L        |Completed|
