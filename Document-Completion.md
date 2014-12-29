@@ -12,7 +12,7 @@ Completed Documentation sections.
 |        H        |Completed|
 |        I        |Completed|
 |        J        |Completed|
-|        K        |Not-Completed|
+|        K        |Completed|
 |        L        |Completed|
 |        M        |Completed|
 |        N        |Completed|
