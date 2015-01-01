@@ -24,5 +24,5 @@ Completed Documentation sections.
 |        T        |Not-Completed|
 |        U        |Not-Completed|
 |        V        |Completed|
-|        W        |Not-Completed|
+|        W        |Completed|
 |        X        |Completed|
