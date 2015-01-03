@@ -19,7 +19,7 @@ Completed Documentation sections.
 |        O        |Completed|
 |        P        |Completed|
 |        Q        |Completed|
-|        R        |Not-Completed|
+|        R        |Completed|
 |        S        |Not-Completed|
 |        T        |Completed|
 |        U        |Completed|
