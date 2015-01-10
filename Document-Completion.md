@@ -5,7 +5,7 @@ Completed Documentation sections.
 |        A        |Completed|
 |        B        |Completed|
 |        C        |Completed|
-|        D        |Not-Completed|
+|        D        |Completed|
 |        E        |Not-Completed|
 |        F        |Completed|
 |        G        |Not-Completed|
