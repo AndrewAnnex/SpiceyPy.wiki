@@ -8,7 +8,7 @@ Completed Documentation sections.
 |        D        |Completed|
 |        E        |Completed|
 |        F        |Completed|
-|        G        |Not-Completed|
+|        G        |Completed|
 |        H        |Completed|
 |        I        |Completed|
 |        J        |Completed|
