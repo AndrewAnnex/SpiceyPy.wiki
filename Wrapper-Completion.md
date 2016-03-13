@@ -195,7 +195,7 @@ Function Name | Written | Tested | Issues |
 [GFDIST](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfdist_c.html)| Yes | Yes |
 [GFEVNT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfevnt_c.html)| No | No | Cells, callbacks?
 [GFFOVE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gffove_c.html)| No | No | Cells, callbacks?
-[GFILUM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfilum_c.html)| No | No |
+[GFILUM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfilum_c.html)| Yes | Yes |
 [GFINTH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfinth_c.html)| Yes | No |
 [GFOCCE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfocce_c.html)| No | No | Cells, also callbacks?
 [GFOCLT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfoclt_c.html)| Yes | Yes | 
