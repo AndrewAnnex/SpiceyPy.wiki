@@ -211,7 +211,7 @@ Function Name | Written | Tested | Issues |
 [GFSNTC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsntc_c.html)| Yes | Yes |
 [GFSSTP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsstp_c.html)| Yes | No |
 [GFSTEP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfstep_c.html)| Yes | No |
-[GFSTOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfstol_c.html)| No | No |
+[GFSTOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfstol_c.html)| Yes | No |
 [GFSUBC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsubc_c.html)| Yes | Yes |
 [GFTFOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gftfov_c.html)| Yes | No |
 [GFUDB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfudb_c.html)| No | No |
