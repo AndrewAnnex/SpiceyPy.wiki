@@ -438,7 +438,7 @@ Function Name | Written | Tested | Issues |
 [SPKW18](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw18_c.html)| No | No |
 [SPKW20](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw20_c.html)| No | No |
 [SRFREC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/srfrec_c.html)| Yes | Yes |
-[SRFXPT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/srfxpt_c.html)| Yes | No |
+[SRFXPT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/srfxpt_c.html)| Yes | Yes |
 [SSIZE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ssize_c.html)| Yes | Yes |
 [STELAB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/stelab_c.html)| Yes | Yes |
 [STPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/stpool_c.html)| Yes | Yes |
