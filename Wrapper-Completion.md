@@ -175,8 +175,8 @@ Function Name | Written | Tested | Issues |
 [EXISTS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/exists_c.html)| Yes | Yes |
 [EXPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/expool_c.html)| Yes | Yes |
 [FAILED](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/failed_c.html)| Yes | Yes |
-[FOVRAY](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/fovray_c.html)| Yes | No |
-[FOVTRG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/fovtrg_c.html)| Yes | No |
+[FOVRAY](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/fovray_c.html)| Yes | Yes |
+[FOVTRG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/fovtrg_c.html)| Yes | Yes |
 [FRAME](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/frame_c.html)| Yes | Yes |
 [FRINFO](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/frinfo_c.html)| Yes | Yes |
 [FRMNAM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/frmnam_c.html)| Yes | Yes |
@@ -334,7 +334,7 @@ Function Name | Written | Tested | Issues |
 [PSV2PL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/psv2pl_c.html)| Yes | Yes |
 [PUTCML](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/putcml_c.html)| Skipped | Skipped | Not needed.
 [PXFORM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pxform_c.html)| Yes | Yes |
-[PXFRM2](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pxfrm2_c.html)| Yes | No |
+[PXFRM2](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pxfrm2_c.html)| Yes | Yes |
 [Q2M](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/q2m_c.html)| Yes | Yes |
 [QCKTRC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/qcktrc_c.html)| Yes | Yes |
 [QDQ2AV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/qdq2av_c.html)| Yes | Yes |
