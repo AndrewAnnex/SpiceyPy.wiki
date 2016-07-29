@@ -60,7 +60,7 @@ Function Name | Written | Tested | Issues |
 [COPY](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/copy_c.html)| Yes | Yes |
 [CPOS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cpos_c.html)| Yes | Yes |
 [CPOSR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cposr_c.html)| Yes | Yes |
-[CVPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cvpool_c.html)| Yes | No |
+[CVPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cvpool_c.html)| Yes | Yes |
 [CYLLAT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cyllat_c.html)| Yes | Yes |
 [CYLREC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cylrec_c.html)| Yes | Yes |
 [CYLSPH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cylsph_c.html)| Yes |Yes |
@@ -205,7 +205,7 @@ Function Name | Written | Tested | Issues |
 [GFREPF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfrepf_c.html)| Yes | No |
 [GFREPI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfrepi_c.html)| Yes | No |
 [GFREPU](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfrepu_c.html)| Yes | No |
-[GFRFOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfrfov_c.html)| Yes | No |
+[GFRFOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfrfov_c.html)| Yes | Yes |
 [GFRR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfrr_c.html)| Yes | Yes |
 [GFSEP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsep_c.html)| Yes | Yes |
 [GFSNTC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsntc_c.html)| Yes | Yes |
@@ -213,7 +213,7 @@ Function Name | Written | Tested | Issues |
 [GFSTEP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfstep_c.html)| Yes | No |
 [GFSTOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfstol_c.html)| Yes | No |
 [GFSUBC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsubc_c.html)| Yes | Yes |
-[GFTFOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gftfov_c.html)| Yes | No |
+[GFTFOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gftfov_c.html)| Yes | Yes |
 [GFUDB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfudb_c.html)| No | No |
 [GFUDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfuds_c.html)| No | No | Call backs
 [GIPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gipool_c.html)| Yes | Yes |
@@ -452,7 +452,7 @@ Function Name | Written | Tested | Issues |
 [SURFNM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/surfnm_c.html)| Yes | Yes |
 [SURFPT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/surfpt_c.html)| Yes | Yes |
 [SURFPV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/surfpv_c.html)| Yes | Yes |
-[SWPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/swpool_c.html)| Yes | No |
+[SWPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/swpool_c.html)| Yes | Yes |
 [SXFORM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/sxform_c.html)| Yes | Yes |
 [SZPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/szpool_c.html)| Yes | Yes |
 [TIMDEF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/timdef_c.html)| Yes | Yes |
