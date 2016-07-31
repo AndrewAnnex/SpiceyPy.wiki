@@ -472,9 +472,9 @@ Function Name | Written | Tested | Issues |
 [TYEAR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/tyear_c.html)| Yes | Yes |
 [UCASE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ucase_c.html)| Yes | Yes |
 [UCRSS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ucrss_c.html)| Yes | Yes |
-[UDDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/uddc_c.html)| No | No | callback
-[UDDF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/uddf_c.html)| No | No | callback
-[UDF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/udf_c.html)| Yes | No | callback
+[UDDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/uddc_c.html)| Yes | Yes | 
+[UDDF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/uddf_c.html)| Yes | Yes | 
+[UDF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/udf_c.html)| Yes | Yes | 
 [UNION](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/union_c.html)| Yes | Yes | 
 [UNITIM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/unitim_c.html)| Yes | Yes |
 [UNLOAD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/unload_c.html)| Yes | Yes |
