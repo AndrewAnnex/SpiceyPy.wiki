@@ -190,8 +190,8 @@ Function Name | Written | Tested | Issues |
 [GETFAT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/getfat_c.html)| Yes | Yes |
 [GETFOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/getfov_c.html)| Yes | Yes |
 [GETMSG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/getmsg_c.html)| Yes | Yes |
-[GFBAIL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfbail_c.html)| Yes | No |
-[GFCLRH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfclrh_c.html)| Yes | No |
+[GFBAIL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfbail_c.html)| Yes | Yes |
+[GFCLRH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfclrh_c.html)| Yes | Yes |
 [GFDIST](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfdist_c.html)| Yes | Yes |
 [GFEVNT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfevnt_c.html)| No | No | Cells, callbacks?
 [GFFOVE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gffove_c.html)| No | No | Cells, callbacks?
