@@ -1,8 +1,8 @@
-Here is a list of new functions introduced in N66 and their status:
+Here is a list of new functions introduced in N66 and their status (see n66 branch):
 
 | Function Name | Written | Tested | Issues |
 |---------------|---------|--------|--------|
-| chbder_c      |         |        |       |          
+| chbder_c      |  yes    |  yes   |       |          
 | cleard_c      |         |        |       |         
 | dasdc_c       |         |        |       |  
 | dashfn_c      |         |        |       |
