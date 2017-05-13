@@ -1,0 +1,57 @@
+Here is a list of new functions introduced in N66 and their status:
+
+| Function Name | Written | Tested | Issue |
+|---------------|---------|--------|-------|
+| chbder_c      |         |        |       |          
+| cleard_c      |         |        |       |         
+| dasdc_c       |         |        |       |  
+| dashfn_c      |         |        |       |
+| dasopw_c      |         |        |       |       
+| dasrfr_c      |         |        |       |
+| dlabbs_c      |         |        |       |        
+| dlabfs_c      |         |        |       |        
+| dlafns_c      |         |        |       |
+| dlafps_c      |         |        |       |
+| dskb02_c      |         |        |       |         
+| dskcls_c      |         |        |       |         
+| dskd02_c      |         |        |       |
+| dskgd_c       |         |        |       |         
+| dskgtl_c      |         |        |       |         
+| dski02_c      |         |        |       |
+| dskmi2_c      |         |        |       |        
+| dskn02_c      |         |        |       |        
+| dskobj_c      |         |        |       |
+| dskopn_c      |         |        |       |
+| dskp02_c      |         |        |       |
+| dskrb2_c      |         |        |       |        
+| dsksrf_c      |         |        |       |
+| dskstl_c      |         |        |       |
+| dskv02_c      |         |        |       |
+| dskw02_c      |         |        |       |
+| dskx02_c      |         |        |       |
+| dskxsi_c      |         |        |       |
+| dskxv_c       |         |        |       |        
+| dskz02_c      |         |        |       |
+| hrmint_c      |         |        |       |
+| illumf_c      |         |        |       |
+| illumg_c      |         |        |       |          
+| latsrf_c      |         |        |       |
+| lgrind_c      |         |        |       |
+| limbpt_c      |         |        |       |
+| oscltx_c      |         |        |       |
+| pckcls_c      |         |        |       |         
+| pckopn_c      |         |        |       |        
+| pckw02_c      |         |        |       |
+| pltar_c       |         |        |       |
+| pltexp_c      |         |        |       |
+| pltnp_c       |         |        |       |          
+| pltnrm_c      |         |        |       |        
+| pltvol_c      |         |        |       |
+| polyds_c      |         |        |       |
+| srfc2s_c      |         |        |       |
+| srfcss_c      |         |        |       |
+| srfnrm_c      |         |        |       |
+| srfs2c_c      |         |        |       |
+| srfscc_c      |         |        |       |
+| termpt_c      |         |        |       |
+ 
