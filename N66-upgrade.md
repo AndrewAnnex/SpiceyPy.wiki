@@ -3,7 +3,7 @@ Here is a list of new functions introduced in N66 and their status (see n66 bran
 | Function Name | Written | Tested | Issues |
 |---------------|---------|--------|--------|
 | chbder_c      |  yes    |  yes   |       |          
-| cleard_c      |         |        |       |         
+| cleard_c      |  no     |   no   |  not worth wrapping    |         
 | dasdc_c       |         |        |       |  
 | dashfn_c      |         |        |       |
 | dasopw_c      |         |        |       |       
