@@ -1,7 +1,7 @@
 Here is a list of new functions introduced in N66 and their status:
 
-| Function Name | Written | Tested | Issue |
-|---------------|---------|--------|-------|
+| Function Name | Written | Tested | Issues |
+|---------------|---------|--------|--------|
 | chbder_c      |         |        |       |          
 | cleard_c      |         |        |       |         
 | dasdc_c       |         |        |       |  
@@ -32,7 +32,7 @@ Here is a list of new functions introduced in N66 and their status:
 | dskxsi_c      |         |        |       |
 | dskxv_c       |         |        |       |        
 | dskz02_c      |         |        |       |
-| hrmint_c      |         |        |       |
+| hrmint_c      |   yes   |  yes   |       |
 | illumf_c      |         |        |       |
 | illumg_c      |         |        |       |          
 | latsrf_c      |         |        |       |
@@ -48,10 +48,10 @@ Here is a list of new functions introduced in N66 and their status:
 | pltnrm_c      |         |        |       |        
 | pltvol_c      |         |        |       |
 | polyds_c      |         |        |       |
-| srfc2s_c      |         |        |       |
-| srfcss_c      |         |        |       |
+| srfc2s_c      |  yes    |  yes   |       |
+| srfcss_c      |  yes    |  yes   |       |
 | srfnrm_c      |         |        |       |
-| srfs2c_c      |         |        |       |
-| srfscc_c      |         |        |       |
+| srfs2c_c      |   yes   |  yes   |       |
+| srfscc_c      |   yes   |  yes   |       |
 | termpt_c      |         |        |       |
  
