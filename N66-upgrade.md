@@ -42,12 +42,12 @@ Here is a list of new functions introduced in N66 and their status (see n66 bran
 | pckcls_c      |         |        |       |         
 | pckopn_c      |         |        |       |        
 | pckw02_c      |         |        |       |
-| pltar_c       |         |        |       |
-| pltexp_c      |         |        |       |
-| pltnp_c       |         |        |       |          
-| pltnrm_c      |         |        |       |        
-| pltvol_c      |         |        |       |
-| polyds_c      |         |        |       |
+| pltar_c       |  yes    |  yes   |       |
+| pltexp_c      |  yes    |  yes   |       |
+| pltnp_c       |  yes    |  yes   |       |          
+| pltnrm_c      |  yes    |  yes   |       |        
+| pltvol_c      |  yes    |  yes   |       |
+| polyds_c      |  yes    |  yes   |       |
 | srfc2s_c      |  yes    |  yes   |       |
 | srfcss_c      |  yes    |  yes   |       |
 | srfnrm_c      |         |        |       |
