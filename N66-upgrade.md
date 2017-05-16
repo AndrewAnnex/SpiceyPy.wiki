@@ -39,9 +39,9 @@ Here is a list of new functions introduced in N66 and their status (see n66 bran
 | lgrind_c      |         |        |       |
 | limbpt_c      |         |        |       |
 | oscltx_c      |         |        |       |
-| pckcls_c      |         |        |       |         
-| pckopn_c      |         |        |       |        
-| pckw02_c      |         |        |       |
+| pckcls_c      |  yes    |  yes   |       |         
+| pckopn_c      |  yes    |  yes   |       |        
+| pckw02_c      |  yes    |  yes   |       |
 | pltar_c       |  yes    |  yes   |       |
 | pltexp_c      |  yes    |  yes   |       |
 | pltnp_c       |  yes    |  yes   |       |          
