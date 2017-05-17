@@ -1,8 +1,9 @@
 Here is a list of new functions introduced in N66 and their status (see n66 branch):
+
 | Function Name | Written | Tested | Issues |
-|:---------------:|---------|--------|--------|
-| [chbder_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/chbder_c.html)      |  yes    |  yes   |       |          
-| [cleard_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cleard_c.html)      |  no     |   no   |  not worth wrapping    |         
+|:---------------:|:---------:|:--------:|:--------:|
+| [chbder_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/chbder_c.html)|  yes    |  yes   |       |          
+| [cleard_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cleard_c.html)|  no     |   no   |not worth wrapping |
 | [dasdc_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dasdc_c.html)       |         |        |       |  
 | [dashfn_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dashfn_c.html)      |         |        |       |
 | [dasopw_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dasopw_c.html)      |         |        |       |       
