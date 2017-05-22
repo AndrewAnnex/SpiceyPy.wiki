@@ -20,11 +20,11 @@ Here is a list of new functions introduced in N66 and their status (see n66 bran
 | [dski02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dski02_c.html)      |         |        |       |
 | [dskmi2_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskmi2_c.html)      |         |        |       |        
 | [dskn02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskn02_c.html)      |         |        |       |        
-| [dskobj_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskobj_c.html)     |         |        |       |
+| [dskobj_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskobj_c.html)      |  yes    | yes    |       |
 | [dskopn_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskopn_c.html)      |         |        |       |
 | [dskp02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskp02_c.html)      |         |        |       |
 | [dskrb2_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskrb2_c.html)      |         |        |       |        
-| [dsksrf_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dsksrf_c.html)      |         |        |       |
+| [dsksrf_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dsksrf_c.html)      |  yes    |  yes   |       |
 | [dskstl_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskstl_c.html)      |  yes    |  yes   |       |
 | [dskv02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskv02_c.html)      |         |        |       |
 | [dskw02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskw02_c.html)      |         |        |       |
