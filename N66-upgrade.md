@@ -8,10 +8,10 @@ Here is a list of new functions introduced in N66 and their status (see n66 bran
 | [dashfn_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dashfn_c.html) | yes    |  yes  |       |
 | [dasopw_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dasopw_c.html) | yes    |  yes  |       |       
 | [dasrfr_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dasrfr_c.html) |  yes   |  yes  |       |
-| [dlabbs_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlabbs_c.html)      |         |        |       |        
-| [dlabfs_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlabfs_c.html)      |         |        |       |        
-| [dlafns_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlafns_c.html)      |         |        |       |
-| [dlafps_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlafps_c.html)      |         |        |       |
+| [dlabbs_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlabbs_c.html) |  yes    |  yes   |       |        
+| [dlabfs_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlabfs_c.html) |  yes    |  yes   |       |        
+| [dlafns_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlafns_c.html) |  yes    |  yes   |       |
+| [dlafps_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlafps_c.html) |  yes    |  yes   |       |
 | [dskb02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskb02_c.html)      |         |        |       |         
 | [dskcls_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskcls_c.html)      |         |        |       |         
 | [dskd02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskd02_c.html)      |         |        |       |
