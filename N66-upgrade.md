@@ -33,9 +33,9 @@ Here is a list of new functions introduced in N66 and their status (see n66 bran
 | [dskxv_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskxv_c.html)       |         |        |       |        
 | [dskz02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskz02_c.html)      |         |        |       |
 | [hrmint_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/hrmint_c.html)      |   yes   |  yes   |       |
-| [illumf_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/illumf_c.html)      |         |        |       |
-| [illumg_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/illumg_c.html)      |         |        |       |          
-| [latsrf_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/latsrf_c.html)      |         |        |       |
+| [illumf_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/illumf_c.html)      |   yes   |  no    |       |
+| [illumg_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/illumg_c.html)      |   yes   |  no    |       |          
+| [latsrf_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/latsrf_c.html)      |   yes   |  yes   |       |
 | [lgrind_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lgrind_c.html)      |  yes    |  yes   |       |
 | [limbpt_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/limbpt_c.html)      |         |        |       |
 | [oscltx_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/oscltx_c.html)      |         |        |       |
