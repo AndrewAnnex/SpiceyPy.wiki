@@ -37,8 +37,8 @@ Here is a list of new functions introduced in N66 and their status (see n66 bran
 | [illumg_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/illumg_c.html)      |   yes   |  no    |       |          
 | [latsrf_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/latsrf_c.html)      |   yes   |  yes   |       |
 | [lgrind_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lgrind_c.html)      |  yes    |  yes   |       |
-| [limbpt_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/limbpt_c.html)      |         |        |       |
-| [oscltx_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/oscltx_c.html)      |         |        |       |
+| [limbpt_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/limbpt_c.html)      |  yes    |  yes   |       |
+| [oscltx_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/oscltx_c.html)      |  yes    |  no    |       |
 | [pckcls_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pckcls_c.html)      |  yes    |  yes   |       |         
 | [pckopn_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pckopn_c.html)      |  yes    |  yes   |       |        
 | [pckw02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pckw02_c.html)      |  yes    |  yes   |       |
@@ -50,7 +50,7 @@ Here is a list of new functions introduced in N66 and their status (see n66 bran
 | [polyds_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/polyds_c.html)      |  yes    |  yes   |       |
 | [srfc2s_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/srfc2s_c.html)      |  yes    |  yes   |       |
 | [srfcss_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/srfcss_c.html)      |  yes    |  yes   |       |
-| [srfnrm_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/srfnrm_c.html)      |         |        |       |
+| [srfnrm_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/srfnrm_c.html)      |  yes    |  yes   |       |
 | [srfs2c_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/srfs2c_c.html)      |   yes   |  yes   |       |
 | [srfscc_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/srfscc_c.html)     |   yes   |  yes   |       |
 | [termpt_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/termpt_c.html)     |         |        |       |
