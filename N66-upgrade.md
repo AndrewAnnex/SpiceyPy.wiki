@@ -53,5 +53,5 @@ Here is a list of new functions introduced in N66 and their status (see n66 bran
 | [srfnrm_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/srfnrm_c.html)      |  yes    |  yes   |       |
 | [srfs2c_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/srfs2c_c.html)      |   yes   |  yes   |       |
 | [srfscc_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/srfscc_c.html)     |   yes   |  yes   |       |
-| [termpt_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/termpt_c.html)     |         |        |       |
+| [termpt_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/termpt_c.html)     |   yes   |  yes   |       |
  
