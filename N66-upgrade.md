@@ -17,21 +17,21 @@ Here is a list of new functions introduced in N66 and their status (see n66 bran
 | [dskd02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskd02_c.html)      |         |        |       |
 | [dskgd_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskgd_c.html)       |         |        |       |         
 | [dskgtl_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskgtl_c.html)      |  yes   |  yes  |       |         
-| [dski02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dski02_c.html)      |         |        |       |
+| [dski02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dski02_c.html)      |   yes   |  yes   |       |
 | [dskmi2_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskmi2_c.html)      |         |        |       |        
-| [dskn02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskn02_c.html)      |         |        |       |        
+| [dskn02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskn02_c.html)      |   yes   |  yes   |       |        
 | [dskobj_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskobj_c.html)      |  yes    | yes    |       |
 | [dskopn_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskopn_c.html)      |  yes    |  yes   |       |
-| [dskp02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskp02_c.html)      |         |        |       |
+| [dskp02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskp02_c.html)      |   yes   |  yes   |       |
 | [dskrb2_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskrb2_c.html)      |         |        |       |        
 | [dsksrf_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dsksrf_c.html)      |  yes    |  yes   |       |
 | [dskstl_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskstl_c.html)      |  yes    |  yes   |       |
-| [dskv02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskv02_c.html)      |         |        |       |
+| [dskv02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskv02_c.html)      |   yes   |  yes   |       |
 | [dskw02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskw02_c.html)      |         |        |       |
 | [dskx02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskx02_c.html)      |         |        |       |
 | [dskxsi_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskxsi_c.html)      |         |        |       |
 | [dskxv_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskxv_c.html)       |         |        |       |        
-| [dskz02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskz02_c.html)      |         |        |       |
+| [dskz02_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskz02_c.html)      |   yes   |  yes   |       |
 | [hrmint_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/hrmint_c.html)      |   yes   |  yes   |       |
 | [illumf_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/illumf_c.html)      |   yes   |  yes    |       |
 | [illumg_c](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/illumg_c.html)      |   yes   |  yes    |       |          
