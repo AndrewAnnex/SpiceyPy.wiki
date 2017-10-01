@@ -36,6 +36,7 @@ Function Name | Written | Tested | Issues |
 [CARD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/card_c.html)| Yes | Yes |
 [CCIFRM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ccifrm_c.html)| Yes | Yes |
 [CGV2EL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cgv2el_c.html)| Yes | Yes |
+[CHBDER](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/chbder_c.html)| Yes | Yes |
 [CHKIN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/chkin_c.html)| Yes | Yes |
 [CHKOUT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/chkout_c.html)| Yes | Yes |
 [CIDFRM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cidfrm_c.html)| Yes | Yes |
@@ -51,6 +52,7 @@ Function Name | Written | Tested | Issues |
 [CKW02](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckw02_c.html)| Yes | Yes |
 [CKW03](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckw03_c.html)| Yes | Yes |
 [CKW05](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ckw05_c.html)| No | No | Ck05 type not made yet
+[CLEARD](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cleard_c.html)| No | No |not worth wrapping
 [CLIGHT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/clight_c.html)| Yes | Yes |
 [CLPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/clpool_c.html)| Yes | Yes |
 [CMPRSS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cmprss_c.html)| Yes | Yes |
@@ -87,14 +89,22 @@ Function Name | Written | Tested | Issues |
 [DAFUS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafus_c.html)| Yes | Yes |
 [DASAC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dasac_c.html)| Yes | Yes |
 [DASCLS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dascls_c.html)| Yes | Yes |
+[DASDC](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dasdc_c.html)| Yes | Yes |
 [DASEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dasec_c.html)| Yes | Yes |
+[DASHFN](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dashfn_c.html)| Yes | Yes |
 [DASOPR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dasopr_c.html)| Yes | Yes |
+[DASOPW](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dasopw_c.html)| Yes | Yes |
+[DASRFR](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dasrfr_c.html)| Yes | Yes |
 [DCYLDR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dcyldr_c.html)| Yes | Yes |
 [DELTET](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/deltet_c.html)| Yes | Yes |
 [DET](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/det_c.html)| Yes | Yes |
 [DGEODR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dgeodr_c.html)| Yes | Yes |
 [DIAGS2](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/diags2_c.html)| Yes | Yes |
 [DIFF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/diff_c.html)| Yes | Yes |
+[dlabbs](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlabbs_c.html)| Yes | Yes |
+[dlabfs](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlabfs_c.html)| Yes | Yes |
+[dlafns](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlafns_c.html)| Yes | Yes |
+[dlafps](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlafps_c.html)| Yes | Yes |
 [DLATDR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlatdr_c.html)| Yes | Yes |
 [DP2HX](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dp2hx_c.html)| Yes | Yes | 
 [DPGRDR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dpgrdr_c.html)| Yes | Yes |
@@ -106,6 +116,26 @@ Function Name | Written | Tested | Issues |
 [DRDLAT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/drdlat_c.html)| Yes | Yes |
 [DRDPGR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/drdpgr_c.html)| Yes | Yes |
 [DRDSPH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/drdsph_c.html)| Yes | Yes |
+[DSKB02](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskb02_c.html)| Yes | Yes |
+[DSKCLS](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskcls_c.html)| Yes | Yes |
+[DSKD02](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskd02_c.html)| Yes | Yes |
+[DSKGD](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskgd_c.html)| Yes | Yes |
+[DSKGTL](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskgtl_c.html)| Yes | Yes |
+[DSKI02](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dski02_c.html)| Yes | Yes |
+[DSKMI2](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskmi2_c.html)| Yes | Yes |
+[DSKN02](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskn02_c.html)| Yes | Yes |
+[DSKOBJ](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskobj_c.html)| Yes | Yes |
+[DSKOBN](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskopn_c.html)| Yes | Yes |
+[DSKP02](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskp02_c.html)| Yes | Yes |
+[DSKRB2](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskrb2_c.html)| Yes | Yes |
+[DSKSRF](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dsksrf_c.html)| Yes | Yes |
+[DSKSTL](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskstl_c.html)| Yes | Yes |
+[DSKV02](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskv02_c.html)| Yes | Yes |
+[DSKE02](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskw02_c.html)| Yes | Yes |
+[DSKX02](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskx02_c.html)| Yes | Yes |
+[DSKXSI](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskxsi_c.html)| Yes | Yes |
+[DSKXV](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskxv_c.html)| Yes | Yes |
+[DSKZ02](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dskz02_c.html)| Yes | Yes |
 [DSPHDR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dsphdr_c.html)| Yes | Yes |
 [DTPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dtpool_c.html)| Yes | Yes |
 [DUCRSS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ducrss_c.html)| Yes | Yes |
