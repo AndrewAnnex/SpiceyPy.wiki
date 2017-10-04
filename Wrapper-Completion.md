@@ -463,10 +463,10 @@ Function Name | Written | Tested | Issues |
 [SPKW10](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw10_c.html)| Yes | Yes |
 [SPKW12](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw12_c.html)| Yes | Yes |
 [SPKW13](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw13_c.html)| Yes | Yes |
-[SPKW15](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw15_c.html)| Yes | No |
-[SPKW17](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw17_c.html)| Yes | No |
+[SPKW15](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw15_c.html)| Yes | Yes |
+[SPKW17](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw17_c.html)| Yes | Yes |
 [SPKW18](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw18_c.html)| No | No |
-[SPKW20](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw20_c.html)| No | No |
+[SPKW20](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/spkw20_c.html)| Yes | Yes |
 [SRFREC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/srfrec_c.html)| Yes | Yes |
 [SRFXPT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/srfxpt_c.html)| Yes | Yes |
 [SSIZE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ssize_c.html)| Yes | Yes |
