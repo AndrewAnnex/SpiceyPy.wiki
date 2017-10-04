@@ -2,8 +2,7 @@
 
 **Written**: Yes if the function wrapper is written, No if it is not written
 
-**Tested**: Most of these functions work as is despite being not tested, but due to editing this page being... tedious, the test field has not been updated for the functions below. Please refer to the [coveralls coverage report](coveralls.io/r/AndrewAnnex/SpiceyPy), also seen as this graphic:
-[![Coverage Status](https://img.shields.io/coveralls/AndrewAnnex/SpiceyPy.svg)](https://coveralls.io/r/Apollo117/SpiceyPy?branch=master)
+**Tested**: Yes if the function is tested in some unit test that is run during the CI builds, else No
 
 **Issues**: Issues or notes for functions.
 
@@ -244,8 +243,8 @@ Function Name | Written | Tested | Issues |
 [GFSTOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfstol_c.html)| Yes | No |
 [GFSUBC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsubc_c.html)| Yes | Yes |
 [GFTFOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gftfov_c.html)| Yes | Yes |
-[GFUDB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfudb_c.html)| No | No |
-[GFUDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfuds_c.html)| No | No | Call backs
+[GFUDB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfudb_c.html)| Yes | Yes |
+[GFUDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfuds_c.html)| Yes | Yes | 
 [GIPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gipool_c.html)| Yes | Yes |
 [GNPOOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gnpool_c.html)| Yes | Yes |
 [HALFPI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/halfpi_c.html)| Yes | Yes |
