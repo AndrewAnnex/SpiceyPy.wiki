@@ -238,8 +238,8 @@ Function Name | Written | Tested | Issues |
 [GFRR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfrr_c.html)| Yes | Yes |
 [GFSEP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsep_c.html)| Yes | Yes |
 [GFSNTC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsntc_c.html)| Yes | Yes |
-[GFSSTP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsstp_c.html)| Yes | No |
-[GFSTEP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfstep_c.html)| Yes | No |
+[GFSSTP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsstp_c.html)| Yes | Yes |
+[GFSTEP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfstep_c.html)| Yes | Yes |
 [GFSTOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfstol_c.html)| Yes | No |
 [GFSUBC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsubc_c.html)| Yes | Yes |
 [GFTFOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gftfov_c.html)| Yes | Yes |
