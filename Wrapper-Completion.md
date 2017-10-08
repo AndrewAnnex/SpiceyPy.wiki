@@ -65,12 +65,12 @@ Function Name | Written | Tested | Issues |
 [CYLLAT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cyllat_c.html)| Yes | Yes |
 [CYLREC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cylrec_c.html)| Yes | Yes |
 [CYLSPH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/cylsph_c.html)| Yes |Yes |
-[DAFAC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafac_c.html)| Yes | No |
+[DAFAC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafac_c.html)| Yes | Yes |
 [DAFBBS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafbbs_c.html)| Yes | Yes |
 [DAFBFS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafbfs_c.html)| Yes | Yes |
 [DAFCLS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafcls_c.html)| Yes | Yes |
 [DAFCS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafcs_c.html)| Yes | Yes |
-[DAFDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafdc_c.html)| Yes | No |
+[DAFDC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafdc_c.html)| Yes | Yes |
 [DAFEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafec_c.html)| Yes | Yes |
 [DAFFNA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/daffna_c.html)| Yes | Yes |
 [DAFFPA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/daffpa_c.html)| Yes | Yes |
@@ -230,7 +230,7 @@ Function Name | Written | Tested | Issues |
 [GFOCLT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfoclt_c.html)| Yes | Yes | 
 [GFPA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfpa_c.html)| Yes | Yes |
 [GFPOSC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfposc_c.html)| Yes | Yes |  
-[GFREFN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfrefn_c.html)| Yes | No |
+[GFREFN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfrefn_c.html)| Yes | Yes |
 [GFREPF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfrepf_c.html)| Yes | No |
 [GFREPI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfrepi_c.html)| Yes | No |
 [GFREPU](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfrepu_c.html)| Yes | No |
@@ -240,7 +240,7 @@ Function Name | Written | Tested | Issues |
 [GFSNTC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsntc_c.html)| Yes | Yes |
 [GFSSTP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsstp_c.html)| Yes | Yes |
 [GFSTEP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfstep_c.html)| Yes | Yes |
-[GFSTOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfstol_c.html)| Yes | No |
+[GFSTOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfstol_c.html)| Yes | Yes |
 [GFSUBC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfsubc_c.html)| Yes | Yes |
 [GFTFOV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gftfov_c.html)| Yes | Yes |
 [GFUDB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfudb_c.html)| Yes | Yes |
@@ -495,7 +495,7 @@ Function Name | Written | Tested | Issues |
 [TRCDEP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/trcdep_c.html)| Yes | Yes |
 [TRCNAM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/trcnam_c.html)| Yes | Yes |
 [TRCOFF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/trcoff_c.html)| Yes | No |
-[TSETYR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/tsetyr_c.html)| Yes | No |
+[TSETYR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/tsetyr_c.html)| Yes | Yes |
 [TWOPI](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/twopi_c.html)| Yes | Yes |
 [TWOVEC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/twovec_c.html)| Yes | Yes |
 [TYEAR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/tyear_c.html)| Yes | Yes |
