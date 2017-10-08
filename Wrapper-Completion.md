@@ -81,10 +81,10 @@ Function Name | Written | Tested | Issues |
 [DAFGSR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafgsr_c.html)| Yes | No |
 [DAFOPR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafopr_c.html)| Yes | Yes |
 [DAFOPW](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafopw_c.html)| Yes | Yes |
-[DAFPS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafps_c.html)| Yes | No |
+[DAFPS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafps_c.html)| Yes | Yes |
 [DAFRDA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafrda_c.html)| Yes | No |
 [DAFRFR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafrfr_c.html)| Yes | Yes |
-[DAFRS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafrs_c.html)| Yes | No |
+[DAFRS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafrs_c.html)| Yes | Yes |
 [DAFUS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dafus_c.html)| Yes | Yes |
 [DASAC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dasac_c.html)| Yes | Yes |
 [DASCLS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dascls_c.html)| Yes | Yes |
