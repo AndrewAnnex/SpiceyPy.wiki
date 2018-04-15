@@ -223,10 +223,10 @@ Function Name | Written | Tested | Issues |
 [GFCLRH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfclrh_c.html)| Yes | Yes |
 [GFDIST](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfdist_c.html)| Yes | Yes |
 [GFEVNT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfevnt_c.html)| No | No | Cells, callbacks?
-[GFFOVE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gffove_c.html)| No | No | Cells, callbacks?
+[GFFOVE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gffove_c.html)| Yes | Yes | 
 [GFILUM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfilum_c.html)| Yes | Yes |
 [GFINTH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfinth_c.html)| Yes | Yes |
-[GFOCCE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfocce_c.html)| No | No | Cells, also callbacks?
+[GFOCCE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfocce_c.html)| Yes | Yes | 
 [GFOCLT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfoclt_c.html)| Yes | Yes | 
 [GFPA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfpa_c.html)| Yes | Yes |
 [GFPOSC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfposc_c.html)| Yes | Yes |  
