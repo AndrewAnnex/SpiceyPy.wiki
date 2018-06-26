@@ -100,10 +100,10 @@ Function Name | Written | Tested | Issues |
 [DGEODR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dgeodr_c.html)| Yes | Yes |
 [DIAGS2](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/diags2_c.html)| Yes | Yes |
 [DIFF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/diff_c.html)| Yes | Yes |
-[dlabbs](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlabbs_c.html)| Yes | Yes |
-[dlabfs](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlabfs_c.html)| Yes | Yes |
-[dlafns](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlafns_c.html)| Yes | Yes |
-[dlafps](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlafps_c.html)| Yes | Yes |
+[DLABBS](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlabbs_c.html)| Yes | Yes |
+[DLABFS](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlabfs_c.html)| Yes | Yes |
+[DLAFNS](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlafns_c.html)| Yes | Yes |
+[DLAFPS](https://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlafps_c.html)| Yes | Yes |
 [DLATDR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dlatdr_c.html)| Yes | Yes |
 [DP2HX](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dp2hx_c.html)| Yes | Yes | 
 [DPGRDR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/dpgrdr_c.html)| Yes | Yes |
