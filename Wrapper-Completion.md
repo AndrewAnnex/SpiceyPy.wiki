@@ -354,6 +354,12 @@ Function Name | Written | Tested | Issues |
 [PL2NVC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pl2nvc_c.html)| Yes | Yes |
 [PL2NVP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pl2nvp_c.html)| Yes | Yes |
 [PL2PSV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pl2psv_c.html)| Yes | Yes |
+[PLTAR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pltar_c.html)| Yes | Yes |
+[PLTEXP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pltexp_c.html)| Yes | Yes |
+[PLTNP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pltnp_c.html)| Yes | Yes |
+[PLTNRM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pltnrm_c.html)| Yes | Yes |
+[PLTVOL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pltvol_c.html)| Yes | Yes |
+[POLYDS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/polyds_c.html)| Yes | Yes |
 [POS](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/pos_c.html)| Yes | Yes |
 [POSR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/posr_c.html)| Yes | Yes |
 [PROMPT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/prompt_c.html)| Skipped | Skipped | Not needed.
