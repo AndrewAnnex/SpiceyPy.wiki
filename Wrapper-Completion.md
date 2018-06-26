@@ -251,6 +251,8 @@ Function Name | Written | Tested | Issues |
 [HX2DP](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/hx2dp_c.html)| Yes | Yes |
 [IDENT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ident_c.html)| Yes | Yes |
 [ILLUM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/illum_c.html)| Yes | Yes |
+[ILLUMF](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/illumf_c.html)| Yes | Yes |
+[ILLUMG](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/illumg_c.html)| Yes | Yes |
 [ILUMIN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ilumin_c.html)| Yes | Yes |
 [INEDPL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/inedpl_c.html)| Yes | Yes |
 [INELPL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/inelpl_c.html)| Yes | Yes |
