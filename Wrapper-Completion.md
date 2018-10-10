@@ -222,7 +222,7 @@ Function Name | Written | Tested | Issues |
 [GFBAIL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfbail_c.html)| Yes | Yes |
 [GFCLRH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfclrh_c.html)| Yes | Yes |
 [GFDIST](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfdist_c.html)| Yes | Yes |
-[GFEVNT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfevnt_c.html)| No | No | Cells, callbacks?
+[GFEVNT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfevnt_c.html)| Yes | Yes | 
 [GFFOVE](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gffove_c.html)| Yes | Yes | 
 [GFILUM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfilum_c.html)| Yes | Yes |
 [GFINTH](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/gfinth_c.html)| Yes | Yes |
