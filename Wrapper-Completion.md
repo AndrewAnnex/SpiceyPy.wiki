@@ -266,6 +266,10 @@ Function Name | Written | Tested | Issues |
 [INTMIN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/intmin_c.html)| Yes | Yes |
 [INVERT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/invert_c.html)| Yes | Yes |
 [INVORT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/invort_c.html)| Yes | Yes |
+[IRFNAM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/FORTRAN/spicelib/irfnam.html)| Yes | Yes |
+[IRFNUM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/FORTRAN/spicelib/irfnum.html)| Yes | Yes |
+[IRFROT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/FORTRAN/spicelib/irfrot.html)| Yes | Yes |
+[IRFTRN](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/FORTRAN/spicelib/irftrn.html)| Yes | Yes |
 [ISORDV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/isordv_c.html)| Yes | Yes |
 [ISRCHC](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/isrchc_c.html)| Yes | Yes |
 [ISRCHD](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/isrchd_c.html)| Yes | Yes |
@@ -279,8 +283,10 @@ Function Name | Written | Tested | Issues |
 [JYEAR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/jyear_c.html)| Yes | Yes |
 [KCLEAR](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/kclear_c.html)| Yes | Yes |
 [KDATA](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/kdata_c.html)| Yes | Yes |
+[KEPLEQ](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/FORTRAN/spicelib/kepleq.html)| Yes | Yes |
 [KINFO](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/kinfo_c.html)| Yes | Yes |
 [KPLFRM](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/kplfrm_c.html)| Yes | Yes |
+[KPSOLV](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/FORTRAN/spicelib/kosolv.html)| Yes | Yes |
 [KTOTAL](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/ktotal_c.html)| Yes | Yes |
 [KXTRCT](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/kxtrct_c.html)| Yes | Yes |
 [LASTNB](http://naif.jpl.nasa.gov/pub/naif/toolkit_docs/C/cspice/lastnb_c.html)| Yes | Yes |
