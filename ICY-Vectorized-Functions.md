@@ -4,11 +4,14 @@ A simple list of functions that are vectorized in ICY.
 |---------------|
 | cspice_appndd |
 | cspice_appndi |
+| cspice_conics |
 | cspice_cylrec |
 | cspice_deltet |
 | cspice_et2lst |
 | cspice_et2utc |
 | cspice_etcal |
+| cspice_fovray |
+| cspice_fovtrg |
 | cspice_furnsh |
 | cspice_georec |
 | cspice_illum |
@@ -18,6 +21,7 @@ A simple list of functions that are vectorized in ICY.
 | cspice_oscelt |
 | cspice_pgrrec |
 | cspice_pxform |
+| cspice_pxfrm2 |
 | cspice_radrec |
 | cspice_reccyl |
 | cspice_recgeo |
