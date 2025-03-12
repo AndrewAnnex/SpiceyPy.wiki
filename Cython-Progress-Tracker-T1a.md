@@ -13,9 +13,9 @@
 | --------- | --------- |
 |  furnsh   |    ☑️     |
 |  unload   |    ☑️     |
-|  deltet   |           |
+|  deltet   |    ☑️     |
 |  et2lst   |           |
-|  et2utc   |           |
+|  et2utc   |    ☑️     |
 |  etcal    |           |
 |  lspcn    |           |
 |  str2et   |           |
