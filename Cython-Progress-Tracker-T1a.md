@@ -1,7 +1,10 @@
-☑️ = Initial implementation, needs testing/benchmarks
-✅ = Complete implementation/done/is fast
-🚶‍➡️ = In progress
-🐌 = To Slow
+☑️ = Initial implementation, needs testing/benchmarks. 
+
+✅ = Complete implementation/done/is fast. 
+
+🚶‍➡️ = In progress. 
+
+🐌 = To Slow. 
 
 
 
