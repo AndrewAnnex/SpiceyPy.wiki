@@ -1,7 +1,15 @@
+☑️ = Initial implementation, needs testing/benchmarks
+✅ = Complete implementation/done/is fast
+🚶‍➡️ = In progress
+🐌 = To Slow
+
+
+
+
 | Function  |   Status  |
 | --------- | --------- |
-|  furnsh   |           |
-|  unload   |           |
+|  furnsh   |    ☑️     |
+|  unload   |    ☑️     |
 |  deltet   |           |
 |  et2lst   |           |
 |  et2utc   |           |
