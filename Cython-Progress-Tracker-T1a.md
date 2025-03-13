@@ -17,7 +17,7 @@
 |  et2lst   |    🚶‍➡️     |
 |  et2utc   |    ☑️     |
 |  etcal    |    ☑️     |
-|  lspcn    |           |
+|  lspcn    |    🚶‍➡️     |
 |  str2et   |    ☑️     |
 |  scs2e    |    🚶‍➡️     |
 |  sce2s    |    🚶‍➡️     |
