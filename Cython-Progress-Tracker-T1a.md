@@ -1,4 +1,4 @@
-☑️ = Initial implementation, needs testing/benchmarks. 
+☑️ = Initial implementation, needs testing/benchmarks/improvements. 
 
 ✅ = Complete implementation/done/is fast. 
 
@@ -16,9 +16,9 @@
 |  deltet   |    ☑️     |
 |  et2lst   |    🚶‍➡️     |
 |  et2utc   |    ☑️     |
-|  etcal    |           |
+|  etcal    |    ☑️     |
 |  lspcn    |           |
-|  str2et   |           |
+|  str2et   |    ☑️     |
 |  scs2e    |           |
 |  sce2s    |           |
 |  sct2e    |           |
@@ -27,13 +27,13 @@
 |  scdecd   |           |
 |  timout   |           |
 |  unitim   |           |
-|  utc2et   |           |
+|  utc2et   |    ☑️     |
 |  ckgp     |           |
 |  ckgpav   |           |
-|  spkezr   |           |
-|  spkez    |           |
+|  spkezr   |    ☑️     |
+|  spkez    |    ☑️     |
 |  spkezp   |           |
-|  spkpos   |           |
+|  spkpos   |    ☑️     |
 |  spkapo   |           |
 |  spkpvn   |           |
 |  spkssb   |           |
