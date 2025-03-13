@@ -19,14 +19,14 @@
 |  etcal    |    ☑️     |
 |  lspcn    |           |
 |  str2et   |    ☑️     |
-|  scs2e    |           |
-|  sce2s    |           |
-|  sct2e    |           |
-|  sce2c    |           |
+|  scs2e    |    🚶‍➡️     |
+|  sce2s    |    🚶‍➡️     |
+|  sct2e    |    🚶‍➡️     |
+|  sce2c    |    🚶‍➡️     |
 |  scencd   |           |
 |  scdecd   |           |
 |  timout   |           |
-|  unitim   |           |
+|  unitim   |    🚶‍➡️     |
 |  utc2et   |    ☑️     |
 |  ckgp     |           |
 |  ckgpav   |           |
