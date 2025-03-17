@@ -49,4 +49,4 @@
 |  subpnt   |           |
 |  subslr   |           |
 |  tangpt   |           |
-|  trgsep   |           |
+|  trgsep   |    🚶‍➡️     |
