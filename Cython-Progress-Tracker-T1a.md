@@ -23,9 +23,9 @@
 |  sce2s    |    🚶‍➡️     |
 |  sct2e    |    🚶‍➡️     |
 |  sce2c    |    🚶‍➡️     |
-|  scencd   |           |
-|  scdecd   |           |
-|  timout   |           |
+|  scencd   |    🚶‍➡️     |
+|  scdecd   |    🚶‍➡️     |
+|  timout   |    🚶‍➡️     |
 |  unitim   |    🚶‍➡️     |
 |  utc2et   |    ☑️     |
 |  ckgp     |           |
