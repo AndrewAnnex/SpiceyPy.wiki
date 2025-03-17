@@ -4,7 +4,7 @@
 
 🚶‍➡️ = In progress. 
 
-🐌 = To Slow. 
+🐌 = Too Slow. 
 
 
 
