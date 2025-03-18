@@ -45,7 +45,7 @@
 |  spkcvt   |           |
 |  fovray   |           |
 |  fovtrg   |           |
-|  sincpt   |           |
+|  sincpt   |    🚶‍➡️     |
 |  subpnt   |    🚶‍➡️     |
 |  subslr   |    🚶‍➡️     |
 |  tangpt   |    🚶‍➡️     |
