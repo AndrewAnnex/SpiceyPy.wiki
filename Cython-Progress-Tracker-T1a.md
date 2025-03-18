@@ -32,7 +32,7 @@
 |  ckgpav   |           |
 |  spkezr   |    ☑️     |
 |  spkez    |    ☑️     |
-|  spkezp   |           |
+|  spkezp   |    🚶‍➡️     |
 |  spkpos   |    ☑️     |
 |  spkapo   |           |
 |  spkpvn   |           |
