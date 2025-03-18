@@ -46,7 +46,7 @@
 |  fovray   |           |
 |  fovtrg   |           |
 |  sincpt   |           |
-|  subpnt   |           |
+|  subpnt   |    🚶‍➡️     |
 |  subslr   |    🚶‍➡️     |
 |  tangpt   |    🚶‍➡️     |
 |  trgsep   |    🚶‍➡️     |
