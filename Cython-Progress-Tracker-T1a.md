@@ -47,6 +47,6 @@
 |  fovtrg   |           |
 |  sincpt   |           |
 |  subpnt   |           |
-|  subslr   |           |
+|  subslr   |    🚶‍➡️     |
 |  tangpt   |    🚶‍➡️     |
 |  trgsep   |    🚶‍➡️     |
