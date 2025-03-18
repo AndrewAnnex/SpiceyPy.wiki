@@ -48,5 +48,5 @@
 |  sincpt   |           |
 |  subpnt   |           |
 |  subslr   |           |
-|  tangpt   |           |
+|  tangpt   |    🚶‍➡️     |
 |  trgsep   |    🚶‍➡️     |
