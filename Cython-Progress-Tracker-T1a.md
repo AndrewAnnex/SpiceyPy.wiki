@@ -28,23 +28,23 @@
 |  timout   |    🚶‍➡️     |
 |  unitim   |    🚶‍➡️     |
 |  utc2et   |    ☑️     |
-|  ckgp     |           |
-|  ckgpav   |           |
+|  ckgp     |    🚶‍➡️     |
+|  ckgpav   |    🚶‍➡️     |
 |  spkezr   |    ☑️     |
 |  spkez    |    ☑️     |
 |  spkezp   |    🚶‍➡️     |
 |  spkpos   |    ☑️     |
-|  spkapo   |           |
-|  spkpvn   |           |
-|  spkssb   |           |
-|  spkgeo   |           |
-|  spkgps   |           |
-|  spkcpo   |           |
-|  spkcpt   |           |
-|  spkcvo   |           |
-|  spkcvt   |           |
-|  fovray   |           |
-|  fovtrg   |           |
+|  spkapo   |    🚶‍➡️     |
+|  spkpvn   |    🚶‍➡️     |
+|  spkssb   |    🚶‍➡️     |
+|  spkgeo   |    🚶‍➡️     |
+|  spkgps   |    🚶‍➡️     |
+|  spkcpo   |    🚶‍➡️     |
+|  spkcpt   |    🚶‍➡️     |
+|  spkcvo   |    🚶‍➡️     |
+|  spkcvt   |    🚶‍➡️     |
+|  fovray   |    🚶‍➡️     |
+|  fovtrg   |    🚶‍➡️     |
 |  sincpt   |    🚶‍➡️     |
 |  subpnt   |    🚶‍➡️     |
 |  subslr   |    🚶‍➡️     |
