@@ -11,12 +11,15 @@
 
 | Function  |   Status  |
 | --------- | --------- |
-|  furnsh   |    ☑️     |
-|  unload   |    ☑️     |
+|  ckgp     |    🚶‍➡️     |
+|  ckgpav   |    🚶‍➡️     |
 |  deltet   |    ☑️     |
+|  etcal    |    ☑️     |
 |  et2lst   |    🚶‍➡️     |
 |  et2utc   |    ☑️     |
-|  etcal    |    ☑️     |
+|  fovray   |    🚶‍➡️     |
+|  fovtrg   |    🚶‍➡️     |
+|  furnsh   |    ☑️     |
 |  lspcn    |    🚶‍➡️     |
 |  str2et   |    ☑️     |
 |  scs2e    |    🚶‍➡️     |
@@ -25,11 +28,6 @@
 |  sce2c    |    🚶‍➡️     |
 |  scencd   |    🚶‍➡️     |
 |  scdecd   |    🚶‍➡️     |
-|  timout   |    🚶‍➡️     |
-|  unitim   |    🚶‍➡️     |
-|  utc2et   |    ☑️     |
-|  ckgp     |    🚶‍➡️     |
-|  ckgpav   |    🚶‍➡️     |
 |  spkezr   |    ☑️     |
 |  spkez    |    ☑️     |
 |  spkezp   |    🚶‍➡️     |
@@ -43,10 +41,12 @@
 |  spkcpt   |    🚶‍➡️     |
 |  spkcvo   |    🚶‍➡️     |
 |  spkcvt   |    🚶‍➡️     |
-|  fovray   |    🚶‍➡️     |
-|  fovtrg   |    🚶‍➡️     |
 |  sincpt   |    🚶‍➡️     |
 |  subpnt   |    🚶‍➡️     |
 |  subslr   |    🚶‍➡️     |
 |  tangpt   |    🚶‍➡️     |
+|  timout   |    🚶‍➡️     |
 |  trgsep   |    🚶‍➡️     |
+|  unitim   |    🚶‍➡️     |
+|  unload   |    ☑️     |
+|  utc2et   |    ☑️     |
