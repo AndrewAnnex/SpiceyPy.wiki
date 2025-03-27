@@ -10,6 +10,7 @@
 
 🧪 = Tested
 
+📄 = Documented
 
 | Function  |   Status  |
 | --------- | --------- |
