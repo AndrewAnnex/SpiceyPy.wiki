@@ -6,7 +6,9 @@
 
 🐌 = Too Slow. 
 
+⏱️ = Has Benchmark
 
+🧪 = Tested
 
 
 | Function  |   Status  |
