@@ -52,9 +52,9 @@
 |  spkpvn   |    ☑️⏱️   |
 |  spkssb   |    ☑️⏱️   |
 |  str2et   |    ☑️⏱️   |
-|  sincpt   |    🚶‍➡️     |
-|  subpnt   |    🚶‍➡️     |
-|  subslr   |    🚶‍➡️     |
+|  sincpt   |    ☑️⏱️🐌 |
+|  subpnt   |    ☑️⏱️   |
+|  subslr   |    ☑️⏱️   |
 |  sxform   |    ☑️⏱️➕  |
 |  tangpt   |    ☑️     |
 |  timout   |    ☑️⏱️🐌  |
