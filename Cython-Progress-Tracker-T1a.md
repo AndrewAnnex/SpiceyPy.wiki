@@ -27,7 +27,7 @@
 |  failed   |    ☑️⏱️➕ |
 |  fovray   |    ☑️⏱️   |
 |  fovtrg   |    ☑️⏱️   |
-|  furnsh   |    ☑️     |
+|  furnsh   |    ☑️⏱️   |
 |  getmsg   |    ☑️⏱️➕  |
 |  lspcn    |    ☑️⏱️   |
 |  qcktrc   |    ☑️⏱️➕  |
@@ -56,9 +56,9 @@
 |  subpnt   |    ☑️⏱️   |
 |  subslr   |    ☑️⏱️   |
 |  sxform   |    ☑️⏱️➕  |
-|  tangpt   |    ☑️     |
+|  tangpt   |    ☑️⏱️   |
 |  timout   |    ☑️⏱️🐌  |
 |  trgsep   |    ☑️⏱️   |
 |  unitim   |    ☑️⏱️   |
-|  unload   |    ☑️     |
+|  unload   |    ☑️⏱️   |
 |  utc2et   |    ☑️⏱️   |
