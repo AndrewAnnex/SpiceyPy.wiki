@@ -56,7 +56,7 @@
 |  subpnt   |    🚶‍➡️     |
 |  subslr   |    🚶‍➡️     |
 |  tangpt   |    ☑️     |
-|  timout   |    🚶‍➡️     |
+|  timout   |    ☑️⏱️🐌  |
 |  trgsep   |    ☑️⏱️   |
 |  unitim   |    ☑️⏱️   |
 |  unload   |    ☑️     |
