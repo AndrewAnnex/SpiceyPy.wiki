@@ -39,8 +39,8 @@
 |  sct2e    |    ☑️⏱️   |
 |  sce2c    |    ☑️⏱️   |
 |  spkapo   |    ☑️⏱️   |
-|  spkcpo   |    🚶‍➡️     |
-|  spkcpt   |    🚶‍➡️     |
+|  spkcpo   |    ☑️⏱️🐌 |
+|  spkcpt   |    ☑️⏱️🐌 |
 |  spkcvt   |    ☑️⏱️   |
 |  spkcvo   |    ☑️⏱️   |
 |  spkez    |    ☑️⏱️   |
