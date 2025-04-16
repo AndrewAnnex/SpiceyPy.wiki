@@ -55,6 +55,7 @@
 |  sincpt   |    🚶‍➡️     |
 |  subpnt   |    🚶‍➡️     |
 |  subslr   |    🚶‍➡️     |
+|  sxform   |    ☑️⏱️➕  |
 |  tangpt   |    ☑️     |
 |  timout   |    ☑️⏱️🐌  |
 |  trgsep   |    ☑️⏱️   |
