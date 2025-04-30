@@ -14,13 +14,15 @@
 
 📄 = Documented
 
+🍎 = Had found flag exception check in spiceypy (will include in cyice)
+
 ➕ = Extra function included
 
 | Function  |   Status   |
 | --------- | ---------- |
 |  b1900    |    ☑️⏱️➕   |
-|  ckgp     |    ☑️🔁⏱️   |
-|  ckgpav   |    ☑️🔁⏱️   |
+|  ckgp     |    ☑️🔁⏱️🍎   |
+|  ckgpav   |    ☑️🔁⏱️🍎  |
 |  convrt   |    ☑️🔁⏱️➕  |
 |  deltet   |    ☑️🔁⏱️   |
 |  et2lst   |    ☑️🔁⏱️   |
@@ -54,7 +56,7 @@
 |  spkpvn   |    ☑️🔁⏱️   |
 |  spkssb   |    ☑️🔁⏱️   |
 |  str2et   |    ☑️🔁⏱️   |
-|  sincpt   |    ☑️🔁⏱️🐌 |
+|  sincpt   |    ☑️🔁⏱️🐌🍎 |
 |  subpnt   |    ☑️🔁⏱️   |
 |  subslr   |    ☑️🔁⏱️   |
 |  sxform   |    ☑️🔁⏱️➕  |
