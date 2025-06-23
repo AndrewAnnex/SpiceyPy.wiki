@@ -22,35 +22,35 @@
  | --------- | ---------- |
  | azlcpo  |      |
  | azlrec  |      |
- | b1900   |  ✅⏱️📄    |
- | b1950   |  ✅⏱️📄    |
- | clight  |  ✅⏱️📄    |
+ | b1900   |  ✅⏱️🧪📄    |
+ | b1950   |  ✅⏱️🧪📄    |
+ | clight  |  ✅⏱️🧪📄    |
  | conics  |      |
  | cyllat  |      |
  | cylrec  |      |
  | cylsph  |      |
- | dpr     |  ✅⏱️📄    |
+ | dpr     |  ✅⏱️🧪📄    |
  | evsgp4  |      |
  | georec  |      |
  | getelm  |      |
- | halfpi  |  ✅⏱️📄    |
+ | halfpi  |  ✅⏱️🧪📄    |
  | illumf  |      |
  | illumg  |      |
  | ilumin  |      |
- | j1900   |  ✅⏱️📄    |
- | j1950   |  ✅⏱️📄    |
- | j2000   |  ✅⏱️📄    |
- | j2100   |  ✅⏱️📄    |
- | jyear   |  ✅⏱️📄    |
- | latcyl  |      |
- | latrec  |      |
- | latsph  |      |
+ | j1900   |  ✅⏱️🧪📄    |
+ | j1950   |  ✅⏱️🧪📄    |
+ | j2000   |  ✅⏱️🧪📄    |
+ | j2100   |  ✅⏱️🧪📄    |
+ | jyear   |  ✅⏱️🧪📄    |
+ | latcyl  |  ☑️🔁⏱️🧪📄   |
+ | latrec  |  ☑️🔁🐌⏱️🧪📄 |
+ | latsph  |  ☑️🔁⏱️🧪📄   |
  | limpt   |      |
  | occult  |      |
  | oscelt  |      |
  | pgrrec  |      |
  | phaseq  |      |
- | pi      |  ✅⏱️📄    |
+ | pi      |  ✅⏱️🧪📄    |
  | radrec  |      |
  | recazl  |      |
  | reccyl  |      |
@@ -59,13 +59,13 @@
  | recpgr  |      |
  | recrad  |      |
  | recsph  |      |
- | rpd     |  ✅⏱️📄    |
- | spd     |  ✅⏱️📄    |
+ | rpd     |  ✅⏱️🧪📄    |
+ | spd     |  ✅⏱️🧪📄    |
  | sphcyl  |      |
  | sphlat  |      |
  | sphrec  |      |
  | srfrec  |      |
  | termpt  |      |
- | twopi   |  ✅⏱️📄    |
- | tyear   |  ✅⏱️📄    |
+ | twopi   |  ✅⏱️🧪📄    |
+ | tyear   |  ✅⏱️🧪📄    |
  | xfmsta  |      |
