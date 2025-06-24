@@ -16,6 +16,8 @@
 
 🍎 = Had found flag exception check in spiceypy (will include in cyice)
 
+🐛 = Bug!
+
 ➕ = Extra function included
 
  | Function  |   Status   |
@@ -26,9 +28,9 @@
  | b1950   |  ✅⏱️🧪📄    |
  | clight  |  ✅⏱️🧪📄    |
  | conics  |      |
- | cyllat  |      |
- | cylrec  |      |
- | cylsph  |      |
+ | cyllat  |  ☑️🔁⏱️🧪📄    |
+ | cylrec  |  ☑️🔁🐌⏱️🧪📄    |
+ | cylsph  |  🐛☑️🔁⏱️🧪📄    |
  | dpr     |  ✅⏱️🧪📄    |
  | evsgp4  |      |
  | georec  |      |
