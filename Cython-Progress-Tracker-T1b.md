@@ -30,7 +30,7 @@
  | conics  |      |
  | cyllat  |  ☑️🔁⏱️🧪📄    |
  | cylrec  |  ☑️🔁🐌⏱️🧪📄    |
- | cylsph  |  🐛☑️🔁⏱️🧪📄    |
+ | cylsph  |  ☑️🔁⏱️🧪📄    |
  | dpr     |  ✅⏱️🧪📄    |
  | evsgp4  |      |
  | georec  |      |
@@ -63,9 +63,9 @@
  | recsph  |      |
  | rpd     |  ✅⏱️🧪📄    |
  | spd     |  ✅⏱️🧪📄    |
- | sphcyl  |      |
- | sphlat  |      |
- | sphrec  |      |
+ | sphcyl  |  ☑️🔁⏱️🧪📄     |
+ | sphlat  |  ☑️🔁⏱️🧪📄     |
+ | sphrec  |  ☑️🔁🐌⏱️🧪📄    |
  | srfrec  |      |
  | termpt  |      |
  | twopi   |  ✅⏱️🧪📄    |
