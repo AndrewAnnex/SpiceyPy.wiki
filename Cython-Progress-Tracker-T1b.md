@@ -66,7 +66,7 @@
  | sphcyl  |  ☑️🔁⏱️🧪📄     |
  | sphlat  |  ☑️🔁⏱️🧪📄     |
  | sphrec  |  ☑️🔁🐌⏱️🧪📄    |
- | srfrec  |      |
+ | srfrec  |  ☑️🔁⏱️🧪📄    |
  | termpt  |      |
  | twopi   |  ✅⏱️🧪📄    |
  | tyear   |  ✅⏱️🧪📄    |
