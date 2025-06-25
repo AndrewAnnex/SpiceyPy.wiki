@@ -56,10 +56,10 @@
  | radrec  |  ☑️🔁⏱️🧪📄    |
  | recazl  |  ☑️🔁⏱️🧪📄    |
  | reccyl  |  ☑️🔁⏱️🧪📄    |
- | recgeo  |  ☑️🔁🐌⏱️🧪📄    |
+ | recgeo  |  ☑️🔁🐌⏱️🧪📄  |
  | reclat  |  ☑️🔁⏱️🧪📄    |
- | recpgr  |  ☑️🔁🐌⏱️🧪📄    |
- | recrad  |      |
+ | recpgr  |  ☑️🔁🐌⏱️🧪📄  |
+ | recrad  |  ☑️🔁⏱️🧪📄    |
  | recsph  |      |
  | rpd     |  ✅⏱️🧪📄    |
  | spd     |  ✅⏱️🧪📄    |
