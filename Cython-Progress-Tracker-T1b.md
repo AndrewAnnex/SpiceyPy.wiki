@@ -33,7 +33,7 @@
  | cylsph  |  ☑️🔁⏱️🧪📄    |
  | dpr     |  ✅⏱️🧪📄    |
  | evsgp4  |      |
- | georec  |      |
+ | georec  |  ☑️🔁⏱️🧪📄    |
  | getelm  |      |
  | halfpi  |  ✅⏱️🧪📄    |
  | illumf  |      |
