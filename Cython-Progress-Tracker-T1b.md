@@ -57,7 +57,7 @@
  | recazl  |  ☑️🔁⏱️🧪📄    |
  | reccyl  |  ☑️🔁⏱️🧪📄    |
  | recgeo  |  ☑️🔁🐌⏱️🧪📄    |
- | reclat  |      |
+ | reclat  |  ☑️🔁⏱️🧪📄    |
  | recpgr  |      |
  | recrad  |      |
  | recsph  |      |
