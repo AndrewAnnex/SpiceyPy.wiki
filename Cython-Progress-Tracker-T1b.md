@@ -53,8 +53,8 @@
  | pgrrec  |      |
  | phaseq  |      |
  | pi      |  ✅⏱️🧪📄    |
- | radrec  |      |
- | recazl  |      |
+ | radrec  |  ☑️🔁⏱️🧪📄    |
+ | recazl  |  ☑️🔁⏱️🧪📄    |
  | reccyl  |      |
  | recgeo  |      |
  | reclat  |      |
