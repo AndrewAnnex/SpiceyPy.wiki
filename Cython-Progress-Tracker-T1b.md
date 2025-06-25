@@ -58,7 +58,7 @@
  | reccyl  |  ☑️🔁⏱️🧪📄    |
  | recgeo  |  ☑️🔁🐌⏱️🧪📄    |
  | reclat  |  ☑️🔁⏱️🧪📄    |
- | recpgr  |      |
+ | recpgr  |  ☑️🔁🐌⏱️🧪📄    |
  | recrad  |      |
  | recsph  |      |
  | rpd     |  ✅⏱️🧪📄    |
