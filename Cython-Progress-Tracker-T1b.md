@@ -56,7 +56,7 @@
  | radrec  |  ☑️🔁⏱️🧪📄    |
  | recazl  |  ☑️🔁⏱️🧪📄    |
  | reccyl  |  ☑️🔁⏱️🧪📄    |
- | recgeo  |      |
+ | recgeo  |  ☑️🔁🐌⏱️🧪📄    |
  | reclat  |      |
  | recpgr  |      |
  | recrad  |      |
