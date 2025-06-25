@@ -55,7 +55,7 @@
  | pi      |  ✅⏱️🧪📄    |
  | radrec  |  ☑️🔁⏱️🧪📄    |
  | recazl  |  ☑️🔁⏱️🧪📄    |
- | reccyl  |      |
+ | reccyl  |  ☑️🔁⏱️🧪📄    |
  | recgeo  |      |
  | reclat  |      |
  | recpgr  |      |
