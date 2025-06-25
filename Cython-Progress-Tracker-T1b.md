@@ -60,7 +60,7 @@
  | reclat  |  ☑️🔁⏱️🧪📄    |
  | recpgr  |  ☑️🔁🐌⏱️🧪📄  |
  | recrad  |  ☑️🔁⏱️🧪📄    |
- | recsph  |      |
+ | recsph  |  ☑️🔁⏱️🧪📄    |
  | rpd     |  ✅⏱️🧪📄    |
  | spd     |  ✅⏱️🧪📄    |
  | sphcyl  |  ☑️🔁⏱️🧪📄     |
