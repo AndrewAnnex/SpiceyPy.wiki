@@ -49,9 +49,9 @@
  | latsph  |  ☑️🔁⏱️🧪📄   |
  | limpt   |      |
  | occult  |      |
- | oscelt  |      |
+ | oscelt  |  ☑️🔁⏱️🧪📄    |
  | pgrrec  |  ☑️🔁⏱️🧪📄    |
- | phaseq  |  ☑️🔁⏱️🧪📄    |
+ | phaseq  |  ☑️🔁🐌⏱️🧪📄    |
  | pi      |  ✅⏱️🧪📄    |
  | radrec  |  ☑️🔁⏱️🧪📄    |
  | recazl  |  ☑️🔁⏱️🧪📄    |
