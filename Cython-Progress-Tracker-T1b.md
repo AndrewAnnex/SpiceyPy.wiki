@@ -70,4 +70,4 @@
  | termpt  |      |
  | twopi   |  ✅⏱️🧪📄    |
  | tyear   |  ✅⏱️🧪📄    |
- | xfmsta  |      |
+ | xfmsta  |  ☑️🔁⏱️🧪📄    |
