@@ -51,7 +51,7 @@
  | occult  |      |
  | oscelt  |      |
  | pgrrec  |  ☑️🔁⏱️🧪📄    |
- | phaseq  |      |
+ | phaseq  |  ☑️🔁⏱️🧪📄    |
  | pi      |  ✅⏱️🧪📄    |
  | radrec  |  ☑️🔁⏱️🧪📄    |
  | recazl  |  ☑️🔁⏱️🧪📄    |
