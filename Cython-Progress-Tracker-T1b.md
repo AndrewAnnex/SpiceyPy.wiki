@@ -50,7 +50,7 @@
  | limpt   |      |
  | occult  |      |
  | oscelt  |      |
- | pgrrec  |      |
+ | pgrrec  |  ☑️🔁⏱️🧪📄    |
  | phaseq  |      |
  | pi      |  ✅⏱️🧪📄    |
  | radrec  |  ☑️🔁⏱️🧪📄    |
