@@ -47,7 +47,7 @@
  | latcyl  |  ☑️🔁⏱️🧪📄   |
  | latrec  |  ☑️🔁🐌⏱️🧪📄 |
  | latsph  |  ☑️🔁⏱️🧪📄   |
- | limpt   |      |
+ | limbpt  |      |
  | occult  |  ☑️🔁🐌⏱️🧪📄    |
  | oscelt  |  ☑️🔁⏱️🧪📄    |
  | pgrrec  |  ☑️🔁⏱️🧪📄    |
