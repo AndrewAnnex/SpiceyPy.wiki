@@ -48,7 +48,7 @@
  | latrec  |  ☑️🔁🐌⏱️🧪📄 |
  | latsph  |  ☑️🔁⏱️🧪📄   |
  | limpt   |      |
- | occult  |      |
+ | occult  |  ☑️🔁🐌⏱️🧪📄    |
  | oscelt  |  ☑️🔁⏱️🧪📄    |
  | pgrrec  |  ☑️🔁⏱️🧪📄    |
  | phaseq  |  ☑️🔁🐌⏱️🧪📄    |
