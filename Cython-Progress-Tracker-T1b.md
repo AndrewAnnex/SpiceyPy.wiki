@@ -34,7 +34,7 @@
  | dpr     |  ✅⏱️🧪📄    |
  | evsgp4  |      |
  | georec  |  ☑️🔁⏱️🧪📄    |
- | getelm  |      |
+ | getelm  |  ☑️🔁🐌⏱️🧪📄    |
  | halfpi  |  ✅⏱️🧪📄    |
  | illumf  |      |
  | illumg  |      |
