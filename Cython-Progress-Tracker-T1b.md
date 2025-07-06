@@ -23,7 +23,7 @@
  | Function  |   Status   |
  | --------- | ---------- |
  | azlcpo  |      |
- | azlrec  |      |
+ | azlrec  |  ✅⏱️🧪📄    |
  | b1900   |  ✅⏱️🧪📄    |
  | b1950   |  ✅⏱️🧪📄    |
  | clight  |  ✅⏱️🧪📄    |
