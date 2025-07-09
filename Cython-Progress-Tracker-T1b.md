@@ -32,7 +32,7 @@
  | cylrec  |  ☑️🔁🐌⏱️🧪📄    |
  | cylsph  |  ☑️🔁⏱️🧪📄    |
  | dpr     |  ✅⏱️🧪📄    |
- | evsgp4  |      |
+ | evsgp4  |  ☑️🔁🐌⏱️🧪📄    |
  | georec  |  ☑️🔁⏱️🧪📄    |
  | getelm  |  ☑️🔁🐌⏱️🧪📄    |
  | halfpi  |  ✅⏱️🧪📄    |
