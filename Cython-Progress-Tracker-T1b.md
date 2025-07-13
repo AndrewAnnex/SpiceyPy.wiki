@@ -38,7 +38,7 @@
  | halfpi  |  ✅⏱️🧪📄    |
  | illumf  |      |
  | illumg  |      |
- | ilumin  |      |
+ | ilumin  |  ✅⏱️🧪📄    |
  | j1900   |  ✅⏱️🧪📄    |
  | j1950   |  ✅⏱️🧪📄    |
  | j2000   |  ✅⏱️🧪📄    |
@@ -48,26 +48,26 @@
  | latrec  |  ☑️🔁🐌⏱️🧪📄 |
  | latsph  |  ☑️🔁⏱️🧪📄   |
  | limbpt  |      |
- | occult  |  ☑️🔁🐌⏱️🧪📄    |
- | oscelt  |  ☑️🔁⏱️🧪📄    |
- | pgrrec  |  ☑️🔁⏱️🧪📄    |
- | phaseq  |  ☑️🔁🐌⏱️🧪📄    |
- | pi      |  ✅⏱️🧪📄    |
- | radrec  |  ☑️🔁⏱️🧪📄    |
- | recazl  |  ☑️🔁⏱️🧪📄    |
- | reccyl  |  ☑️🔁⏱️🧪📄    |
- | recgeo  |  ☑️🔁🐌⏱️🧪📄  |
- | reclat  |  ☑️🔁⏱️🧪📄    |
- | recpgr  |  ☑️🔁🐌⏱️🧪📄  |
- | recrad  |  ☑️🔁⏱️🧪📄    |
- | recsph  |  ☑️🔁⏱️🧪📄    |
+ | occult  |  ☑️🔁🐌⏱️🧪📄 |
+ | oscelt  |  ☑️🔁⏱️🧪📄   |
+ | pgrrec  |  ☑️🔁⏱️🧪📄   |
+ | phaseq  |  ☑️🔁🐌⏱️🧪📄  |
+ | pi      |  ✅⏱️🧪📄     |
+ | radrec  |  ☑️🔁⏱️🧪📄   |
+ | recazl  |  ☑️🔁⏱️🧪📄   |
+ | reccyl  |  ☑️🔁⏱️🧪📄   |
+ | recgeo  |  ☑️🔁🐌⏱️🧪📄 |
+ | reclat  |  ☑️🔁⏱️🧪📄   |
+ | recpgr  |  ☑️🔁🐌⏱️🧪📄 |
+ | recrad  |  ☑️🔁⏱️🧪📄   |
+ | recsph  |  ☑️🔁⏱️🧪📄   |
  | rpd     |  ✅⏱️🧪📄    |
  | spd     |  ✅⏱️🧪📄    |
- | sphcyl  |  ☑️🔁⏱️🧪📄     |
- | sphlat  |  ☑️🔁⏱️🧪📄     |
- | sphrec  |  ☑️🔁🐌⏱️🧪📄    |
- | srfrec  |  ☑️🔁⏱️🧪📄    |
+ | sphcyl  |  ☑️🔁⏱️🧪📄   |
+ | sphlat  |  ☑️🔁⏱️🧪📄   |
+ | sphrec  |  ☑️🔁🐌⏱️🧪📄 |
+ | srfrec  |  ☑️🔁⏱️🧪📄   |
  | termpt  |      |
  | twopi   |  ✅⏱️🧪📄    |
  | tyear   |  ✅⏱️🧪📄    |
- | xfmsta  |  ☑️🔁⏱️🧪📄    |
+ | xfmsta  |  ☑️🔁⏱️🧪📄  |
