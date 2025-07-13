@@ -36,8 +36,8 @@
  | georec  |  ☑️🔁⏱️🧪📄    |
  | getelm  |  ☑️🔁🐌⏱️🧪📄    |
  | halfpi  |  ✅⏱️🧪📄    |
- | illumf  |      |
- | illumg  |      |
+ | illumf  |  ✅⏱️🧪📄    |
+ | illumg  |  ✅⏱️🧪📄    |
  | ilumin  |  ✅⏱️🧪📄    |
  | j1900   |  ✅⏱️🧪📄    |
  | j1950   |  ✅⏱️🧪📄    |
