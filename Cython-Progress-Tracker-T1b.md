@@ -22,8 +22,8 @@
 
  | Function  |   Status   |
  | --------- | ---------- |
- | azlcpo  |  ✅⏱️🧪📄    |
- | azlrec  |  ✅⏱️🧪📄    |
+ | azlcpo  |  ✅🔁⏱️🧪📄    |
+ | azlrec  |  ✅🔁⏱️🧪📄    |
  | b1900   |  ✅⏱️🧪📄    |
  | b1950   |  ✅⏱️🧪📄    |
  | clight  |  ✅⏱️🧪📄    |
@@ -36,9 +36,9 @@
  | georec  |  ☑️🔁⏱️🧪📄    |
  | getelm  |  ☑️🔁🐌⏱️🧪📄    |
  | halfpi  |  ✅⏱️🧪📄    |
- | illumf  |  ✅⏱️🧪📄    |
- | illumg  |  ✅⏱️🧪📄    |
- | ilumin  |  ✅⏱️🧪📄    |
+ | illumf  |  ✅🔁⏱️🧪📄    |
+ | illumg  |  ✅🔁⏱️🧪📄    |
+ | ilumin  |  ✅🔁⏱️🧪📄    |
  | j1900   |  ✅⏱️🧪📄    |
  | j1950   |  ✅⏱️🧪📄    |
  | j2000   |  ✅⏱️🧪📄    |
@@ -47,7 +47,7 @@
  | latcyl  |  ☑️🔁⏱️🧪📄   |
  | latrec  |  ☑️🔁🐌⏱️🧪📄 |
  | latsph  |  ☑️🔁⏱️🧪📄   |
- | limbpt  |      |
+ | limbpt  |  ✅🔁🐌⏱️🧪📄      |
  | occult  |  ☑️🔁🐌⏱️🧪📄 |
  | oscelt  |  ☑️🔁⏱️🧪📄   |
  | pgrrec  |  ☑️🔁⏱️🧪📄   |
@@ -67,7 +67,7 @@
  | sphlat  |  ☑️🔁⏱️🧪📄   |
  | sphrec  |  ☑️🔁🐌⏱️🧪📄 |
  | srfrec  |  ☑️🔁⏱️🧪📄   |
- | termpt  |      |
+ | termpt  |  ✅🔁🐌⏱️🧪📄    |
  | twopi   |  ✅⏱️🧪📄    |
  | tyear   |  ✅⏱️🧪📄    |
  | xfmsta  |  ☑️🔁⏱️🧪📄  |
